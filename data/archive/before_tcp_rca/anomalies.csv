@@ -1,0 +1,554 @@
+timestamp,experiment_id,mode,traffic_condition,entity_type,entity_name,source_host,destination_host,interface,metric_name,metric_value,unit,fault_type,threshold_type,threshold,anomaly,anomaly_reason
+2026-11-19T05:51:41,20261119_055138_ccdeef,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:51:41,20261119_055138_ccdeef,experiment,idle,path,Host1->Host3,Host1,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:51:43,20261119_055138_ccdeef,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:51:43,20261119_055138_ccdeef,experiment,idle,path,Host1->Host4,Host1,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:51:46,20261119_055138_ccdeef,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:51:46,20261119_055138_ccdeef,experiment,idle,path,Host2->Host3,Host2,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:51:49,20261119_055138_ccdeef,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:51:49,20261119_055138_ccdeef,experiment,idle,path,Host2->Host4,Host2,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:51:51,20261119_055138_ccdeef,experiment,idle,path,Host3->Host1,Host3,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:51:51,20261119_055138_ccdeef,experiment,idle,path,Host3->Host1,Host3,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:51:53,20261119_055138_ccdeef,experiment,idle,path,Host3->Host2,Host3,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:51:53,20261119_055138_ccdeef,experiment,idle,path,Host3->Host2,Host3,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:51:56,20261119_055138_ccdeef,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:51:56,20261119_055138_ccdeef,experiment,idle,path,Host4->Host1,Host4,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:51:58,20261119_055138_ccdeef,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:51:58,20261119_055138_ccdeef,experiment,idle,path,Host4->Host2,Host4,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:51:59,20261119_055138_ccdeef,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T05:51:59,20261119_055138_ccdeef,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T05:52:00,20261119_055138_ccdeef,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T05:52:00,20261119_055138_ccdeef,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T05:52:03,20261119_055138_ccdeef,experiment,idle,path,Host1->Host2,Host1,Host2,,rtt_avg_ms,1.0285,ms,inter_switch_link_failure,upper,0.922236,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:03,20261119_055138_ccdeef,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,1.903,ms,inter_switch_link_failure,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:05,20261119_055138_ccdeef,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:05,20261119_055138_ccdeef,experiment,idle,path,Host1->Host3,Host1,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:07,20261119_055138_ccdeef,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:07,20261119_055138_ccdeef,experiment,idle,path,Host1->Host4,Host1,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:10,20261119_055138_ccdeef,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:10,20261119_055138_ccdeef,experiment,idle,path,Host2->Host3,Host2,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:12,20261119_055138_ccdeef,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:12,20261119_055138_ccdeef,experiment,idle,path,Host2->Host4,Host2,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:14,20261119_055138_ccdeef,experiment,idle,path,Host3->Host1,Host3,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:14,20261119_055138_ccdeef,experiment,idle,path,Host3->Host1,Host3,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:16,20261119_055138_ccdeef,experiment,idle,path,Host3->Host2,Host3,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:16,20261119_055138_ccdeef,experiment,idle,path,Host3->Host2,Host3,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:19,20261119_055138_ccdeef,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:19,20261119_055138_ccdeef,experiment,idle,path,Host4->Host1,Host4,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:21,20261119_055138_ccdeef,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:21,20261119_055138_ccdeef,experiment,idle,path,Host4->Host2,Host4,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:23,20261119_055138_ccdeef,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T05:52:23,20261119_055138_ccdeef,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T05:52:23,20261119_055138_ccdeef,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T05:52:23,20261119_055138_ccdeef,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T05:52:26,20261119_055138_ccdeef,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,1.437,ms,inter_switch_link_failure,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:28,20261119_055138_ccdeef,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:28,20261119_055138_ccdeef,experiment,idle,path,Host1->Host3,Host1,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:30,20261119_055138_ccdeef,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:30,20261119_055138_ccdeef,experiment,idle,path,Host1->Host4,Host1,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:33,20261119_055138_ccdeef,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:33,20261119_055138_ccdeef,experiment,idle,path,Host2->Host3,Host2,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:35,20261119_055138_ccdeef,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:35,20261119_055138_ccdeef,experiment,idle,path,Host2->Host4,Host2,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:37,20261119_055138_ccdeef,experiment,idle,path,Host3->Host1,Host3,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:37,20261119_055138_ccdeef,experiment,idle,path,Host3->Host1,Host3,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:39,20261119_055138_ccdeef,experiment,idle,path,Host3->Host2,Host3,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:39,20261119_055138_ccdeef,experiment,idle,path,Host3->Host2,Host3,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:40,20261119_055138_ccdeef,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,1.126,ms,inter_switch_link_failure,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:42,20261119_055138_ccdeef,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:42,20261119_055138_ccdeef,experiment,idle,path,Host4->Host1,Host4,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:45,20261119_055138_ccdeef,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:52:45,20261119_055138_ccdeef,experiment,idle,path,Host4->Host2,Host4,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T05:52:46,20261119_055138_ccdeef,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T05:52:46,20261119_055138_ccdeef,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T05:52:46,20261119_055138_ccdeef,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T05:52:46,20261119_055138_ccdeef,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T05:55:44,20261119_055542_41445b,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,212.0,ms,high_latency,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:44,20261119_055542_41445b,experiment,idle,path,Host1->Host3,Host1,Host3,,jitter_ms,2.0,ms,high_latency,upper,1.487657,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:46,20261119_055542_41445b,experiment,idle,path,Host1->Host4,Host1,Host4,,rtt_avg_ms,301.5,ms,high_latency,upper,0.787581,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:46,20261119_055542_41445b,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,177.0,ms,high_latency,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:48,20261119_055542_41445b,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,297.5,ms,high_latency,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:48,20261119_055542_41445b,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,189.0,ms,high_latency,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:49,20261119_055542_41445b,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,303.0,ms,high_latency,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:49,20261119_055542_41445b,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,200.0,ms,high_latency,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:50,20261119_055542_41445b,experiment,idle,path,Host3->Host1,Host3,Host1,,rtt_avg_ms,206.5,ms,high_latency,upper,1.290593,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:50,20261119_055542_41445b,experiment,idle,path,Host3->Host1,Host3,Host1,,jitter_ms,9.0,ms,high_latency,upper,1.704371,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:52,20261119_055542_41445b,experiment,idle,path,Host3->Host2,Host3,Host2,,rtt_avg_ms,199.5,ms,high_latency,upper,0.409744,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:52,20261119_055542_41445b,experiment,idle,path,Host3->Host2,Host3,Host2,,jitter_ms,19.0,ms,high_latency,upper,0.706366,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:54,20261119_055542_41445b,experiment,idle,path,Host4->Host1,Host4,Host1,,rtt_avg_ms,210.0,ms,high_latency,upper,0.888131,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:54,20261119_055542_41445b,experiment,idle,path,Host4->Host1,Host4,Host1,,jitter_ms,2.0,ms,high_latency,upper,1.125295,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:55,20261119_055542_41445b,experiment,idle,path,Host4->Host2,Host4,Host2,,rtt_avg_ms,206.0,ms,high_latency,upper,0.885637,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:55,20261119_055542_41445b,experiment,idle,path,Host4->Host2,Host4,Host2,,jitter_ms,18.0,ms,high_latency,upper,1.008127,yes,Measurement exceeded upper threshold
+2026-11-19T05:55:56,20261119_055542_41445b,experiment,idle,path,Host4->Host3,Host4,Host3,,jitter_ms,0.443,ms,high_latency,upper,0.346948,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:00,20261119_055542_41445b,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,1.416,ms,high_latency,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:01,20261119_055542_41445b,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,197.0,ms,high_latency,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:03,20261119_055542_41445b,experiment,idle,path,Host1->Host4,Host1,Host4,,rtt_avg_ms,200.0,ms,high_latency,upper,0.787581,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:03,20261119_055542_41445b,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,24.0,ms,high_latency,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:05,20261119_055542_41445b,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,197.0,ms,high_latency,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:05,20261119_055542_41445b,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,6.0,ms,high_latency,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:06,20261119_055542_41445b,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,198.0,ms,high_latency,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:06,20261119_055542_41445b,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,6.0,ms,high_latency,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:07,20261119_055542_41445b,experiment,idle,path,Host3->Host1,Host3,Host1,,rtt_avg_ms,200.5,ms,high_latency,upper,1.290593,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:09,20261119_055542_41445b,experiment,idle,path,Host3->Host2,Host3,Host2,,rtt_avg_ms,203.0,ms,high_latency,upper,0.409744,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:09,20261119_055542_41445b,experiment,idle,path,Host3->Host2,Host3,Host2,,jitter_ms,2.0,ms,high_latency,upper,0.706366,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:10,20261119_055542_41445b,experiment,idle,path,Host3->Host4,Host3,Host4,,rtt_avg_ms,1.065,ms,high_latency,upper,0.831969,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:10,20261119_055542_41445b,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,1.89,ms,high_latency,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:11,20261119_055542_41445b,experiment,idle,path,Host4->Host1,Host4,Host1,,rtt_avg_ms,205.5,ms,high_latency,upper,0.888131,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:11,20261119_055542_41445b,experiment,idle,path,Host4->Host1,Host4,Host1,,jitter_ms,47.0,ms,high_latency,upper,1.125295,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:12,20261119_055542_41445b,experiment,idle,path,Host4->Host2,Host4,Host2,,rtt_avg_ms,202.5,ms,high_latency,upper,0.885637,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:12,20261119_055542_41445b,experiment,idle,path,Host4->Host2,Host4,Host2,,jitter_ms,5.0,ms,high_latency,upper,1.008127,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:18,20261119_055542_41445b,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,210.0,ms,high_latency,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:18,20261119_055542_41445b,experiment,idle,path,Host1->Host3,Host1,Host3,,jitter_ms,16.0,ms,high_latency,upper,1.487657,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:19,20261119_055542_41445b,experiment,idle,path,Host1->Host4,Host1,Host4,,rtt_avg_ms,192.5,ms,high_latency,upper,0.787581,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:19,20261119_055542_41445b,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,11.0,ms,high_latency,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:20,20261119_055542_41445b,experiment,idle,path,Host2->Host1,Host2,Host1,,rtt_avg_ms,1.432,ms,high_latency,upper,0.302018,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:20,20261119_055542_41445b,experiment,idle,path,Host2->Host1,Host2,Host1,,jitter_ms,2.696,ms,high_latency,upper,0.323035,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:21,20261119_055542_41445b,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,208.5,ms,high_latency,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:21,20261119_055542_41445b,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,9.0,ms,high_latency,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:23,20261119_055542_41445b,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,202.5,ms,high_latency,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:23,20261119_055542_41445b,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,21.0,ms,high_latency,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:24,20261119_055542_41445b,experiment,idle,path,Host3->Host1,Host3,Host1,,rtt_avg_ms,206.0,ms,high_latency,upper,1.290593,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:24,20261119_055542_41445b,experiment,idle,path,Host3->Host1,Host3,Host1,,jitter_ms,4.0,ms,high_latency,upper,1.704371,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:25,20261119_055542_41445b,experiment,idle,path,Host3->Host2,Host3,Host2,,rtt_avg_ms,204.0,ms,high_latency,upper,0.409744,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:25,20261119_055542_41445b,experiment,idle,path,Host3->Host2,Host3,Host2,,jitter_ms,24.0,ms,high_latency,upper,0.706366,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:27,20261119_055542_41445b,experiment,idle,path,Host4->Host1,Host4,Host1,,rtt_avg_ms,201.0,ms,high_latency,upper,0.888131,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:27,20261119_055542_41445b,experiment,idle,path,Host4->Host1,Host4,Host1,,jitter_ms,4.0,ms,high_latency,upper,1.125295,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:29,20261119_055542_41445b,experiment,idle,path,Host4->Host2,Host4,Host2,,rtt_avg_ms,209.0,ms,high_latency,upper,0.885637,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:34,20261119_055542_41445b,experiment,idle,path,Host1->Host2,Host1,Host2,,rtt_avg_ms,0.99,ms,high_latency,upper,0.922236,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:34,20261119_055542_41445b,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,1.82,ms,high_latency,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:35,20261119_055542_41445b,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,196.5,ms,high_latency,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:35,20261119_055542_41445b,experiment,idle,path,Host1->Host3,Host1,Host3,,jitter_ms,3.0,ms,high_latency,upper,1.487657,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:36,20261119_055542_41445b,experiment,idle,path,Host1->Host4,Host1,Host4,,rtt_avg_ms,201.0,ms,high_latency,upper,0.787581,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:38,20261119_055542_41445b,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,195.5,ms,high_latency,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:38,20261119_055542_41445b,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,3.0,ms,high_latency,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:39,20261119_055542_41445b,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,195.5,ms,high_latency,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:39,20261119_055542_41445b,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,9.0,ms,high_latency,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:41,20261119_055542_41445b,experiment,idle,path,Host3->Host1,Host3,Host1,,rtt_avg_ms,200.5,ms,high_latency,upper,1.290593,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:41,20261119_055542_41445b,experiment,idle,path,Host3->Host1,Host3,Host1,,jitter_ms,3.0,ms,high_latency,upper,1.704371,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:42,20261119_055542_41445b,experiment,idle,path,Host3->Host2,Host3,Host2,,rtt_avg_ms,203.5,ms,high_latency,upper,0.409744,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:42,20261119_055542_41445b,experiment,idle,path,Host3->Host2,Host3,Host2,,jitter_ms,3.0,ms,high_latency,upper,0.706366,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:43,20261119_055542_41445b,experiment,idle,path,Host3->Host4,Host3,Host4,,rtt_avg_ms,1.425,ms,high_latency,upper,0.831969,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:43,20261119_055542_41445b,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,2.71,ms,high_latency,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:44,20261119_055542_41445b,experiment,idle,path,Host4->Host1,Host4,Host1,,rtt_avg_ms,205.5,ms,high_latency,upper,0.888131,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:44,20261119_055542_41445b,experiment,idle,path,Host4->Host1,Host4,Host1,,jitter_ms,5.0,ms,high_latency,upper,1.125295,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:45,20261119_055542_41445b,experiment,idle,path,Host4->Host2,Host4,Host2,,rtt_avg_ms,205.0,ms,high_latency,upper,0.885637,yes,Measurement exceeded upper threshold
+2026-11-19T05:56:45,20261119_055542_41445b,experiment,idle,path,Host4->Host2,Host4,Host2,,jitter_ms,20.0,ms,high_latency,upper,1.008127,yes,Measurement exceeded upper threshold
+2026-11-19T05:59:27,20261119_055924_68e204,experiment,idle,path,Host1->Host4,Host1,Host4,,rtt_avg_ms,0.8465,ms,packet_loss,upper,0.787581,yes,Measurement exceeded upper threshold
+2026-11-19T05:59:27,20261119_055924_68e204,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,1.367,ms,packet_loss,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T05:59:29,20261119_055924_68e204,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,2.3275,ms,packet_loss,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T05:59:29,20261119_055924_68e204,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,4.425,ms,packet_loss,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T05:59:35,20261119_055924_68e204,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:59:37,20261119_055924_68e204,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:59:44,20261119_055924_68e204,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,1.64,ms,packet_loss,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T05:59:44,20261119_055924_68e204,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:59:48,20261119_055924_68e204,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T05:59:49,20261119_055924_68e204,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,1.2965,ms,packet_loss,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T05:59:49,20261119_055924_68e204,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,2.307,ms,packet_loss,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T05:59:55,20261119_055924_68e204,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T06:00:02,20261119_055924_68e204,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T06:00:05,20261119_055924_68e204,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,2.8615,ms,packet_loss,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T06:00:05,20261119_055924_68e204,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,5.517,ms,packet_loss,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T06:00:09,20261119_055924_68e204,experiment,idle,path,Host3->Host2,Host3,Host2,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T06:00:22,20261119_055924_68e204,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T06:03:31,20261119_060328_bd0b18,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,1.025,ms,bandwidth_limitation,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T06:03:38,20261119_060328_bd0b18,experiment,idle,path,Host3->Host4,Host3,Host4,,rtt_avg_ms,1.0325,ms,bandwidth_limitation,upper,0.831969,yes,Measurement exceeded upper threshold
+2026-11-19T06:03:38,20261119_060328_bd0b18,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,1.895,ms,bandwidth_limitation,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T06:03:39,20261119_060328_bd0b18,experiment,idle,path,Host4->Host1,Host4,Host1,,rtt_avg_ms,1.7375,ms,bandwidth_limitation,upper,0.888131,yes,Measurement exceeded upper threshold
+2026-11-19T06:03:39,20261119_060328_bd0b18,experiment,idle,path,Host4->Host1,Host4,Host1,,jitter_ms,3.285,ms,bandwidth_limitation,upper,1.125295,yes,Measurement exceeded upper threshold
+2026-11-19T06:03:45,20261119_060328_bd0b18,experiment,idle,path,Host1->Host2,Host1,Host2,,rtt_avg_ms,1.1575,ms,bandwidth_limitation,upper,0.922236,yes,Measurement exceeded upper threshold
+2026-11-19T06:03:45,20261119_060328_bd0b18,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,1.985,ms,bandwidth_limitation,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T06:03:49,20261119_060328_bd0b18,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,1.4205,ms,bandwidth_limitation,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T06:03:49,20261119_060328_bd0b18,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,2.539,ms,bandwidth_limitation,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T06:04:00,20261119_060328_bd0b18,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,1.435,ms,bandwidth_limitation,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T06:04:01,20261119_060328_bd0b18,experiment,idle,path,Host1->Host3,Host1,Host3,,jitter_ms,1.763,ms,bandwidth_limitation,upper,1.487657,yes,Measurement exceeded upper threshold
+2026-11-19T06:04:23,20261119_060328_bd0b18,experiment,idle,path,Host3->Host4,Host3,Host4,,rtt_avg_ms,1.102,ms,bandwidth_limitation,upper,0.831969,yes,Measurement exceeded upper threshold
+2026-11-19T06:04:23,20261119_060328_bd0b18,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,2.036,ms,bandwidth_limitation,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T09:50:53,20261119_095051_d4be1b,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,307.0,ms,high_latency,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T09:50:53,20261119_095051_d4be1b,experiment,idle,path,Host1->Host3,Host1,Host3,,jitter_ms,200.0,ms,high_latency,upper,1.487657,yes,Measurement exceeded upper threshold
+2026-11-19T09:50:54,20261119_095051_d4be1b,experiment,idle,path,Host1->Host4,Host1,Host4,,rtt_avg_ms,306.0,ms,high_latency,upper,0.787581,yes,Measurement exceeded upper threshold
+2026-11-19T09:50:54,20261119_095051_d4be1b,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,210.0,ms,high_latency,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T09:50:57,20261119_095051_d4be1b,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,310.5,ms,high_latency,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T09:50:57,20261119_095051_d4be1b,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,201.0,ms,high_latency,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T09:50:58,20261119_095051_d4be1b,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,303.5,ms,high_latency,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T09:50:58,20261119_095051_d4be1b,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,217.0,ms,high_latency,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T09:50:59,20261119_095051_d4be1b,experiment,idle,path,Host3->Host1,Host3,Host1,,rtt_avg_ms,198.0,ms,high_latency,upper,1.290593,yes,Measurement exceeded upper threshold
+2026-11-19T09:50:59,20261119_095051_d4be1b,experiment,idle,path,Host3->Host1,Host3,Host1,,jitter_ms,18.0,ms,high_latency,upper,1.704371,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:00,20261119_095051_d4be1b,experiment,idle,path,Host3->Host2,Host3,Host2,,rtt_avg_ms,208.5,ms,high_latency,upper,0.409744,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:00,20261119_095051_d4be1b,experiment,idle,path,Host3->Host2,Host3,Host2,,jitter_ms,1.0,ms,high_latency,upper,0.706366,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:01,20261119_095051_d4be1b,experiment,idle,path,Host3->Host4,Host3,Host4,,rtt_avg_ms,1.742,ms,high_latency,upper,0.831969,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:01,20261119_095051_d4be1b,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,3.316,ms,high_latency,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:03,20261119_095051_d4be1b,experiment,idle,path,Host4->Host1,Host4,Host1,,rtt_avg_ms,195.0,ms,high_latency,upper,0.888131,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:03,20261119_095051_d4be1b,experiment,idle,path,Host4->Host1,Host4,Host1,,jitter_ms,16.0,ms,high_latency,upper,1.125295,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:04,20261119_095051_d4be1b,experiment,idle,path,Host4->Host2,Host4,Host2,,rtt_avg_ms,204.5,ms,high_latency,upper,0.885637,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:10,20261119_095051_d4be1b,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,193.5,ms,high_latency,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:10,20261119_095051_d4be1b,experiment,idle,path,Host1->Host3,Host1,Host3,,jitter_ms,15.0,ms,high_latency,upper,1.487657,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:12,20261119_095051_d4be1b,experiment,idle,path,Host1->Host4,Host1,Host4,,rtt_avg_ms,200.5,ms,high_latency,upper,0.787581,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:12,20261119_095051_d4be1b,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,1.0,ms,high_latency,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:14,20261119_095051_d4be1b,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,191.5,ms,high_latency,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:14,20261119_095051_d4be1b,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,5.0,ms,high_latency,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:15,20261119_095051_d4be1b,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,207.0,ms,high_latency,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:15,20261119_095051_d4be1b,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,6.0,ms,high_latency,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:16,20261119_095051_d4be1b,experiment,idle,path,Host3->Host1,Host3,Host1,,rtt_avg_ms,202.5,ms,high_latency,upper,1.290593,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:16,20261119_095051_d4be1b,experiment,idle,path,Host3->Host1,Host3,Host1,,jitter_ms,13.0,ms,high_latency,upper,1.704371,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:18,20261119_095051_d4be1b,experiment,idle,path,Host3->Host2,Host3,Host2,,rtt_avg_ms,199.5,ms,high_latency,upper,0.409744,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:18,20261119_095051_d4be1b,experiment,idle,path,Host3->Host2,Host3,Host2,,jitter_ms,3.0,ms,high_latency,upper,0.706366,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:20,20261119_095051_d4be1b,experiment,idle,path,Host4->Host1,Host4,Host1,,rtt_avg_ms,198.0,ms,high_latency,upper,0.888131,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:20,20261119_095051_d4be1b,experiment,idle,path,Host4->Host1,Host4,Host1,,jitter_ms,10.0,ms,high_latency,upper,1.125295,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:21,20261119_095051_d4be1b,experiment,idle,path,Host4->Host2,Host4,Host2,,rtt_avg_ms,206.5,ms,high_latency,upper,0.885637,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:21,20261119_095051_d4be1b,experiment,idle,path,Host4->Host2,Host4,Host2,,jitter_ms,3.0,ms,high_latency,upper,1.008127,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:27,20261119_095124_4bd041,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:27,20261119_095124_4bd041,experiment,idle,path,Host1->Host3,Host1,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:51:30,20261119_095124_4bd041,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:30,20261119_095124_4bd041,experiment,idle,path,Host1->Host4,Host1,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:51:33,20261119_095124_4bd041,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:33,20261119_095124_4bd041,experiment,idle,path,Host2->Host3,Host2,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:51:35,20261119_095124_4bd041,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:35,20261119_095124_4bd041,experiment,idle,path,Host2->Host4,Host2,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:51:37,20261119_095124_4bd041,experiment,idle,path,Host3->Host1,Host3,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:37,20261119_095124_4bd041,experiment,idle,path,Host3->Host1,Host3,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:51:39,20261119_095124_4bd041,experiment,idle,path,Host3->Host2,Host3,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:39,20261119_095124_4bd041,experiment,idle,path,Host3->Host2,Host3,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:51:42,20261119_095124_4bd041,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:42,20261119_095124_4bd041,experiment,idle,path,Host4->Host1,Host4,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:51:44,20261119_095124_4bd041,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:44,20261119_095124_4bd041,experiment,idle,path,Host4->Host2,Host4,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:51:45,20261119_095124_4bd041,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T09:51:45,20261119_095124_4bd041,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T09:51:46,20261119_095124_4bd041,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T09:51:46,20261119_095124_4bd041,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T09:51:51,20261119_095124_4bd041,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:51,20261119_095124_4bd041,experiment,idle,path,Host1->Host3,Host1,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:51:53,20261119_095124_4bd041,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:53,20261119_095124_4bd041,experiment,idle,path,Host1->Host4,Host1,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:51:56,20261119_095124_4bd041,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:56,20261119_095124_4bd041,experiment,idle,path,Host2->Host3,Host2,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:51:58,20261119_095124_4bd041,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:51:58,20261119_095124_4bd041,experiment,idle,path,Host2->Host4,Host2,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:52:00,20261119_095124_4bd041,experiment,idle,path,Host3->Host1,Host3,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:52:00,20261119_095124_4bd041,experiment,idle,path,Host3->Host1,Host3,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:52:02,20261119_095124_4bd041,experiment,idle,path,Host3->Host2,Host3,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:52:02,20261119_095124_4bd041,experiment,idle,path,Host3->Host2,Host3,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:52:05,20261119_095124_4bd041,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:52:05,20261119_095124_4bd041,experiment,idle,path,Host4->Host1,Host4,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:52:07,20261119_095124_4bd041,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:52:07,20261119_095124_4bd041,experiment,idle,path,Host4->Host2,Host4,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T09:52:08,20261119_095124_4bd041,experiment,idle,path,Host4->Host3,Host4,Host3,,rtt_avg_ms,0.434,ms,inter_switch_link_failure,upper,0.341015,yes,Measurement exceeded upper threshold
+2026-11-19T09:52:08,20261119_095124_4bd041,experiment,idle,path,Host4->Host3,Host4,Host3,,jitter_ms,0.74,ms,inter_switch_link_failure,upper,0.346948,yes,Measurement exceeded upper threshold
+2026-11-19T09:52:10,20261119_095124_4bd041,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T09:52:10,20261119_095124_4bd041,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T09:52:10,20261119_095124_4bd041,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T09:52:10,20261119_095124_4bd041,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T09:52:21,20261119_095212_ec12b4,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,1.087,ms,packet_loss,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T09:52:32,20261119_095212_ec12b4,experiment,idle,path,Host2->Host1,Host2,Host1,,rtt_avg_ms,0.371,ms,packet_loss,upper,0.302018,yes,Measurement exceeded upper threshold
+2026-11-19T09:52:32,20261119_095212_ec12b4,experiment,idle,path,Host2->Host1,Host2,Host1,,jitter_ms,0.548,ms,packet_loss,upper,0.323035,yes,Measurement exceeded upper threshold
+2026-11-19T09:52:34,20261119_095212_ec12b4,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:52:37,20261119_095212_ec12b4,experiment,idle,path,Host3->Host1,Host3,Host1,,packet_loss_pct,100.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T09:52:37,20261119_095212_ec12b4,experiment,idle,path,Host3->Host1,Host3,Host1,,path_reachability,0,boolean,packet_loss,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:02:36,20261119_100234_ba0998,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,306.5,ms,high_latency,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:36,20261119_100234_ba0998,experiment,idle,path,Host1->Host3,Host1,Host3,,jitter_ms,217.0,ms,high_latency,upper,1.487657,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:37,20261119_100234_ba0998,experiment,idle,path,Host1->Host4,Host1,Host4,,rtt_avg_ms,298.5,ms,high_latency,upper,0.787581,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:37,20261119_100234_ba0998,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,195.0,ms,high_latency,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:40,20261119_100234_ba0998,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,298.5,ms,high_latency,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:40,20261119_100234_ba0998,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,199.0,ms,high_latency,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:41,20261119_100234_ba0998,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,295.5,ms,high_latency,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:41,20261119_100234_ba0998,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,225.0,ms,high_latency,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:42,20261119_100234_ba0998,experiment,idle,path,Host3->Host1,Host3,Host1,,rtt_avg_ms,189.5,ms,high_latency,upper,1.290593,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:42,20261119_100234_ba0998,experiment,idle,path,Host3->Host1,Host3,Host1,,jitter_ms,13.0,ms,high_latency,upper,1.704371,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:43,20261119_100234_ba0998,experiment,idle,path,Host3->Host2,Host3,Host2,,rtt_avg_ms,209.5,ms,high_latency,upper,0.409744,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:43,20261119_100234_ba0998,experiment,idle,path,Host3->Host2,Host3,Host2,,jitter_ms,11.0,ms,high_latency,upper,0.706366,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:46,20261119_100234_ba0998,experiment,idle,path,Host4->Host1,Host4,Host1,,rtt_avg_ms,192.0,ms,high_latency,upper,0.888131,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:46,20261119_100234_ba0998,experiment,idle,path,Host4->Host1,Host4,Host1,,jitter_ms,4.0,ms,high_latency,upper,1.125295,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:47,20261119_100234_ba0998,experiment,idle,path,Host4->Host2,Host4,Host2,,rtt_avg_ms,202.5,ms,high_latency,upper,0.885637,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:47,20261119_100234_ba0998,experiment,idle,path,Host4->Host2,Host4,Host2,,jitter_ms,11.0,ms,high_latency,upper,1.008127,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:48,20261119_100234_ba0998,experiment,idle,path,Host4->Host3,Host4,Host3,,rtt_avg_ms,1.0165,ms,high_latency,upper,0.341015,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:48,20261119_100234_ba0998,experiment,idle,path,Host4->Host3,Host4,Host3,,jitter_ms,1.867,ms,high_latency,upper,0.346948,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:51,20261119_100234_ba0998,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,1.221,ms,high_latency,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:53,20261119_100234_ba0998,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,196.5,ms,high_latency,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:54,20261119_100234_ba0998,experiment,idle,path,Host1->Host4,Host1,Host4,,rtt_avg_ms,213.0,ms,high_latency,upper,0.787581,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:54,20261119_100234_ba0998,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,10.0,ms,high_latency,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:56,20261119_100234_ba0998,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,197.5,ms,high_latency,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:56,20261119_100234_ba0998,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,13.0,ms,high_latency,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:57,20261119_100234_ba0998,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,194.5,ms,high_latency,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:57,20261119_100234_ba0998,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,7.0,ms,high_latency,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:59,20261119_100234_ba0998,experiment,idle,path,Host3->Host1,Host3,Host1,,rtt_avg_ms,198.5,ms,high_latency,upper,1.290593,yes,Measurement exceeded upper threshold
+2026-11-19T10:02:59,20261119_100234_ba0998,experiment,idle,path,Host3->Host1,Host3,Host1,,jitter_ms,7.0,ms,high_latency,upper,1.704371,yes,Measurement exceeded upper threshold
+2026-11-19T10:03:00,20261119_100234_ba0998,experiment,idle,path,Host3->Host2,Host3,Host2,,rtt_avg_ms,202.5,ms,high_latency,upper,0.409744,yes,Measurement exceeded upper threshold
+2026-11-19T10:03:00,20261119_100234_ba0998,experiment,idle,path,Host3->Host2,Host3,Host2,,jitter_ms,3.0,ms,high_latency,upper,0.706366,yes,Measurement exceeded upper threshold
+2026-11-19T10:03:02,20261119_100234_ba0998,experiment,idle,path,Host4->Host1,Host4,Host1,,rtt_avg_ms,203.5,ms,high_latency,upper,0.888131,yes,Measurement exceeded upper threshold
+2026-11-19T10:03:02,20261119_100234_ba0998,experiment,idle,path,Host4->Host1,Host4,Host1,,jitter_ms,11.0,ms,high_latency,upper,1.125295,yes,Measurement exceeded upper threshold
+2026-11-19T10:03:03,20261119_100234_ba0998,experiment,idle,path,Host4->Host2,Host4,Host2,,rtt_avg_ms,210.5,ms,high_latency,upper,0.885637,yes,Measurement exceeded upper threshold
+2026-11-19T10:03:03,20261119_100234_ba0998,experiment,idle,path,Host4->Host2,Host4,Host2,,jitter_ms,17.0,ms,high_latency,upper,1.008127,yes,Measurement exceeded upper threshold
+2026-11-19T10:05:34,20261119_100530_eecaa2,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:05:34,20261119_100530_eecaa2,experiment,idle,path,Host1->Host3,Host1,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:05:36,20261119_100530_eecaa2,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:05:36,20261119_100530_eecaa2,experiment,idle,path,Host1->Host4,Host1,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:05:39,20261119_100530_eecaa2,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:05:39,20261119_100530_eecaa2,experiment,idle,path,Host2->Host3,Host2,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:05:41,20261119_100530_eecaa2,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:05:41,20261119_100530_eecaa2,experiment,idle,path,Host2->Host4,Host2,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:05:43,20261119_100530_eecaa2,experiment,idle,path,Host3->Host1,Host3,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:05:43,20261119_100530_eecaa2,experiment,idle,path,Host3->Host1,Host3,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:05:45,20261119_100530_eecaa2,experiment,idle,path,Host3->Host2,Host3,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:05:45,20261119_100530_eecaa2,experiment,idle,path,Host3->Host2,Host3,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:05:48,20261119_100530_eecaa2,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:05:48,20261119_100530_eecaa2,experiment,idle,path,Host4->Host1,Host4,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:05:50,20261119_100530_eecaa2,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:05:50,20261119_100530_eecaa2,experiment,idle,path,Host4->Host2,Host4,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:05:51,20261119_100530_eecaa2,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T10:05:51,20261119_100530_eecaa2,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T10:05:51,20261119_100530_eecaa2,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T10:05:51,20261119_100530_eecaa2,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T10:05:56,20261119_100530_eecaa2,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:05:56,20261119_100530_eecaa2,experiment,idle,path,Host1->Host3,Host1,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:05:58,20261119_100530_eecaa2,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:05:58,20261119_100530_eecaa2,experiment,idle,path,Host1->Host4,Host1,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:06:01,20261119_100530_eecaa2,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:06:01,20261119_100530_eecaa2,experiment,idle,path,Host2->Host3,Host2,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:06:04,20261119_100530_eecaa2,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:06:04,20261119_100530_eecaa2,experiment,idle,path,Host2->Host4,Host2,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:06:06,20261119_100530_eecaa2,experiment,idle,path,Host3->Host1,Host3,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:06:06,20261119_100530_eecaa2,experiment,idle,path,Host3->Host1,Host3,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:06:08,20261119_100530_eecaa2,experiment,idle,path,Host3->Host2,Host3,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:06:08,20261119_100530_eecaa2,experiment,idle,path,Host3->Host2,Host3,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:06:09,20261119_100530_eecaa2,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,1.185,ms,inter_switch_link_failure,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T10:06:11,20261119_100530_eecaa2,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:06:11,20261119_100530_eecaa2,experiment,idle,path,Host4->Host1,Host4,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:06:13,20261119_100530_eecaa2,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:06:13,20261119_100530_eecaa2,experiment,idle,path,Host4->Host2,Host4,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:06:14,20261119_100530_eecaa2,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T10:06:14,20261119_100530_eecaa2,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T10:06:15,20261119_100530_eecaa2,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T10:06:15,20261119_100530_eecaa2,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T10:16:45,20261119_101644_ec1295,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,1.549,ms,packet_loss,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T10:16:46,20261119_101644_ec1295,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,514.507,ms,packet_loss,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T10:16:46,20261119_101644_ec1295,experiment,idle,path,Host1->Host3,Host1,Host3,,jitter_ms,1028.986,ms,packet_loss,upper,1.487657,yes,Measurement exceeded upper threshold
+2026-11-19T10:16:47,20261119_101644_ec1295,experiment,idle,path,Host1->Host4,Host1,Host4,,rtt_avg_ms,510.5265,ms,packet_loss,upper,0.787581,yes,Measurement exceeded upper threshold
+2026-11-19T10:16:47,20261119_101644_ec1295,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,1020.947,ms,packet_loss,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T10:16:48,20261119_101644_ec1295,experiment,idle,path,Host2->Host1,Host2,Host1,,rtt_avg_ms,0.327,ms,packet_loss,upper,0.302018,yes,Measurement exceeded upper threshold
+2026-11-19T10:16:48,20261119_101644_ec1295,experiment,idle,path,Host2->Host1,Host2,Host1,,jitter_ms,0.56,ms,packet_loss,upper,0.323035,yes,Measurement exceeded upper threshold
+2026-11-19T10:16:49,20261119_101644_ec1295,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,1.8415,ms,packet_loss,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T10:16:49,20261119_101644_ec1295,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,3.477,ms,packet_loss,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T10:16:50,20261119_101644_ec1295,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,1.173,ms,packet_loss,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T10:16:50,20261119_101644_ec1295,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,2.134,ms,packet_loss,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T10:16:53,20261119_101644_ec1295,experiment,idle,path,Host3->Host4,Host3,Host4,,rtt_avg_ms,2.935,ms,packet_loss,upper,0.831969,yes,Measurement exceeded upper threshold
+2026-11-19T10:16:53,20261119_101644_ec1295,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,5.71,ms,packet_loss,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T10:16:55,20261119_101644_ec1295,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:16:57,20261119_101644_ec1295,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:17:02,20261119_101644_ec1295,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,1.153,ms,packet_loss,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T10:17:05,20261119_101644_ec1295,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:17:08,20261119_101644_ec1295,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:17:09,20261119_101644_ec1295,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,1.523,ms,packet_loss,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T10:17:09,20261119_101644_ec1295,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,2.854,ms,packet_loss,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T10:17:13,20261119_101644_ec1295,experiment,idle,path,Host3->Host4,Host3,Host4,,rtt_avg_ms,1.065,ms,packet_loss,upper,0.831969,yes,Measurement exceeded upper threshold
+2026-11-19T10:17:13,20261119_101644_ec1295,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,1.95,ms,packet_loss,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T10:27:37,20261119_102734_48abff,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:27:37,20261119_102734_48abff,experiment,idle,path,Host1->Host3,Host1,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:27:39,20261119_102734_48abff,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:27:39,20261119_102734_48abff,experiment,idle,path,Host1->Host4,Host1,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:27:42,20261119_102734_48abff,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:27:42,20261119_102734_48abff,experiment,idle,path,Host2->Host3,Host2,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:27:44,20261119_102734_48abff,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:27:44,20261119_102734_48abff,experiment,idle,path,Host2->Host4,Host2,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:27:46,20261119_102734_48abff,experiment,idle,path,Host3->Host1,Host3,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:27:46,20261119_102734_48abff,experiment,idle,path,Host3->Host1,Host3,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:27:48,20261119_102734_48abff,experiment,idle,path,Host3->Host2,Host3,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:27:48,20261119_102734_48abff,experiment,idle,path,Host3->Host2,Host3,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:27:51,20261119_102734_48abff,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:27:51,20261119_102734_48abff,experiment,idle,path,Host4->Host1,Host4,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:27:53,20261119_102734_48abff,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:27:53,20261119_102734_48abff,experiment,idle,path,Host4->Host2,Host4,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:27:55,20261119_102734_48abff,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T10:27:55,20261119_102734_48abff,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T10:27:55,20261119_102734_48abff,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T10:27:55,20261119_102734_48abff,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T10:27:58,20261119_102734_48abff,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,1.285,ms,inter_switch_link_failure,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T10:28:00,20261119_102734_48abff,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:28:00,20261119_102734_48abff,experiment,idle,path,Host1->Host3,Host1,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:28:02,20261119_102734_48abff,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:28:02,20261119_102734_48abff,experiment,idle,path,Host1->Host4,Host1,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:28:05,20261119_102734_48abff,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:28:05,20261119_102734_48abff,experiment,idle,path,Host2->Host3,Host2,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:28:07,20261119_102734_48abff,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:28:07,20261119_102734_48abff,experiment,idle,path,Host2->Host4,Host2,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:28:09,20261119_102734_48abff,experiment,idle,path,Host3->Host1,Host3,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:28:09,20261119_102734_48abff,experiment,idle,path,Host3->Host1,Host3,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:28:11,20261119_102734_48abff,experiment,idle,path,Host3->Host2,Host3,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:28:11,20261119_102734_48abff,experiment,idle,path,Host3->Host2,Host3,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:28:15,20261119_102734_48abff,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:28:15,20261119_102734_48abff,experiment,idle,path,Host4->Host1,Host4,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:28:17,20261119_102734_48abff,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:28:17,20261119_102734_48abff,experiment,idle,path,Host4->Host2,Host4,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:28:18,20261119_102734_48abff,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T10:28:18,20261119_102734_48abff,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T10:28:18,20261119_102734_48abff,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T10:28:18,20261119_102734_48abff,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T10:29:17,20261119_102914_c80cbb,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:17,20261119_102914_c80cbb,experiment,idle,path,Host1->Host3,Host1,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:19,20261119_102914_c80cbb,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:19,20261119_102914_c80cbb,experiment,idle,path,Host1->Host4,Host1,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:20,20261119_102914_c80cbb,experiment,idle,path,Host2->Host1,Host2,Host1,,jitter_ms,0.357,ms,inter_switch_link_failure,upper,0.323035,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:22,20261119_102914_c80cbb,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:22,20261119_102914_c80cbb,experiment,idle,path,Host2->Host3,Host2,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:24,20261119_102914_c80cbb,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:24,20261119_102914_c80cbb,experiment,idle,path,Host2->Host4,Host2,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:27,20261119_102914_c80cbb,experiment,idle,path,Host3->Host1,Host3,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:27,20261119_102914_c80cbb,experiment,idle,path,Host3->Host1,Host3,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:29,20261119_102914_c80cbb,experiment,idle,path,Host3->Host2,Host3,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:29,20261119_102914_c80cbb,experiment,idle,path,Host3->Host2,Host3,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:30,20261119_102914_c80cbb,experiment,idle,path,Host3->Host4,Host3,Host4,,rtt_avg_ms,2.18,ms,inter_switch_link_failure,upper,0.831969,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:30,20261119_102914_c80cbb,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,4.22,ms,inter_switch_link_failure,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:32,20261119_102914_c80cbb,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:32,20261119_102914_c80cbb,experiment,idle,path,Host4->Host1,Host4,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:34,20261119_102914_c80cbb,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:34,20261119_102914_c80cbb,experiment,idle,path,Host4->Host2,Host4,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:35,20261119_102914_c80cbb,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T10:29:35,20261119_102914_c80cbb,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T10:29:35,20261119_102914_c80cbb,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T10:29:35,20261119_102914_c80cbb,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T10:29:39,20261119_102914_c80cbb,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,1.154,ms,inter_switch_link_failure,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:41,20261119_102914_c80cbb,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:41,20261119_102914_c80cbb,experiment,idle,path,Host1->Host3,Host1,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:43,20261119_102914_c80cbb,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:43,20261119_102914_c80cbb,experiment,idle,path,Host1->Host4,Host1,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:46,20261119_102914_c80cbb,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:46,20261119_102914_c80cbb,experiment,idle,path,Host2->Host3,Host2,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:48,20261119_102914_c80cbb,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:48,20261119_102914_c80cbb,experiment,idle,path,Host2->Host4,Host2,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:50,20261119_102914_c80cbb,experiment,idle,path,Host3->Host1,Host3,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:50,20261119_102914_c80cbb,experiment,idle,path,Host3->Host1,Host3,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:52,20261119_102914_c80cbb,experiment,idle,path,Host3->Host2,Host3,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:52,20261119_102914_c80cbb,experiment,idle,path,Host3->Host2,Host3,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:55,20261119_102914_c80cbb,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:55,20261119_102914_c80cbb,experiment,idle,path,Host4->Host1,Host4,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:57,20261119_102914_c80cbb,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:29:57,20261119_102914_c80cbb,experiment,idle,path,Host4->Host2,Host4,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:29:59,20261119_102914_c80cbb,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T10:29:59,20261119_102914_c80cbb,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T10:29:59,20261119_102914_c80cbb,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T10:29:59,20261119_102914_c80cbb,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T10:34:32,20261119_103431_ab60a2,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,1.248,ms,high_latency,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:34,20261119_103431_ab60a2,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,321.0,ms,high_latency,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:34,20261119_103431_ab60a2,experiment,idle,path,Host1->Host3,Host1,Host3,,jitter_ms,210.0,ms,high_latency,upper,1.487657,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:35,20261119_103431_ab60a2,experiment,idle,path,Host1->Host4,Host1,Host4,,rtt_avg_ms,313.0,ms,high_latency,upper,0.787581,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:35,20261119_103431_ab60a2,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,210.0,ms,high_latency,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:37,20261119_103431_ab60a2,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,306.5,ms,high_latency,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:37,20261119_103431_ab60a2,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,243.0,ms,high_latency,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:38,20261119_103431_ab60a2,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,306.0,ms,high_latency,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:38,20261119_103431_ab60a2,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,214.0,ms,high_latency,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:39,20261119_103431_ab60a2,experiment,idle,path,Host3->Host1,Host3,Host1,,rtt_avg_ms,197.0,ms,high_latency,upper,1.290593,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:39,20261119_103431_ab60a2,experiment,idle,path,Host3->Host1,Host3,Host1,,jitter_ms,10.0,ms,high_latency,upper,1.704371,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:41,20261119_103431_ab60a2,experiment,idle,path,Host3->Host2,Host3,Host2,,rtt_avg_ms,202.0,ms,high_latency,upper,0.409744,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:41,20261119_103431_ab60a2,experiment,idle,path,Host3->Host2,Host3,Host2,,jitter_ms,16.0,ms,high_latency,upper,0.706366,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:43,20261119_103431_ab60a2,experiment,idle,path,Host4->Host1,Host4,Host1,,rtt_avg_ms,194.5,ms,high_latency,upper,0.888131,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:44,20261119_103431_ab60a2,experiment,idle,path,Host4->Host2,Host4,Host2,,rtt_avg_ms,205.5,ms,high_latency,upper,0.885637,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:44,20261119_103431_ab60a2,experiment,idle,path,Host4->Host2,Host4,Host2,,jitter_ms,5.0,ms,high_latency,upper,1.008127,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:50,20261119_103431_ab60a2,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,209.0,ms,high_latency,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:50,20261119_103431_ab60a2,experiment,idle,path,Host1->Host3,Host1,Host3,,jitter_ms,6.0,ms,high_latency,upper,1.487657,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:51,20261119_103431_ab60a2,experiment,idle,path,Host1->Host4,Host1,Host4,,rtt_avg_ms,198.0,ms,high_latency,upper,0.787581,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:51,20261119_103431_ab60a2,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,12.0,ms,high_latency,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:53,20261119_103431_ab60a2,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,213.5,ms,high_latency,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:53,20261119_103431_ab60a2,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,13.0,ms,high_latency,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:54,20261119_103431_ab60a2,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,193.5,ms,high_latency,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:54,20261119_103431_ab60a2,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,17.0,ms,high_latency,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:56,20261119_103431_ab60a2,experiment,idle,path,Host3->Host1,Host3,Host1,,rtt_avg_ms,203.5,ms,high_latency,upper,1.290593,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:56,20261119_103431_ab60a2,experiment,idle,path,Host3->Host1,Host3,Host1,,jitter_ms,19.0,ms,high_latency,upper,1.704371,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:57,20261119_103431_ab60a2,experiment,idle,path,Host3->Host2,Host3,Host2,,rtt_avg_ms,185.0,ms,high_latency,upper,0.409744,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:58,20261119_103431_ab60a2,experiment,idle,path,Host3->Host4,Host3,Host4,,rtt_avg_ms,2.202,ms,high_latency,upper,0.831969,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:58,20261119_103431_ab60a2,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,4.236,ms,high_latency,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:59,20261119_103431_ab60a2,experiment,idle,path,Host4->Host1,Host4,Host1,,rtt_avg_ms,195.0,ms,high_latency,upper,0.888131,yes,Measurement exceeded upper threshold
+2026-11-19T10:34:59,20261119_103431_ab60a2,experiment,idle,path,Host4->Host1,Host4,Host1,,jitter_ms,8.0,ms,high_latency,upper,1.125295,yes,Measurement exceeded upper threshold
+2026-11-19T10:35:00,20261119_103431_ab60a2,experiment,idle,path,Host4->Host2,Host4,Host2,,rtt_avg_ms,201.5,ms,high_latency,upper,0.885637,yes,Measurement exceeded upper threshold
+2026-11-19T10:35:00,20261119_103431_ab60a2,experiment,idle,path,Host4->Host2,Host4,Host2,,jitter_ms,21.0,ms,high_latency,upper,1.008127,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:44,20261119_104042_cb9cc7,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,295.5,ms,high_latency,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:44,20261119_104042_cb9cc7,experiment,idle,path,Host1->Host3,Host1,Host3,,jitter_ms,205.0,ms,high_latency,upper,1.487657,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:46,20261119_104042_cb9cc7,experiment,idle,path,Host1->Host4,Host1,Host4,,rtt_avg_ms,301.0,ms,high_latency,upper,0.787581,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:46,20261119_104042_cb9cc7,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,228.0,ms,high_latency,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:48,20261119_104042_cb9cc7,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,302.5,ms,high_latency,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:48,20261119_104042_cb9cc7,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,197.0,ms,high_latency,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:49,20261119_104042_cb9cc7,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,296.5,ms,high_latency,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:49,20261119_104042_cb9cc7,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,215.0,ms,high_latency,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:50,20261119_104042_cb9cc7,experiment,idle,path,Host3->Host1,Host3,Host1,,rtt_avg_ms,198.5,ms,high_latency,upper,1.290593,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:51,20261119_104042_cb9cc7,experiment,idle,path,Host3->Host2,Host3,Host2,,rtt_avg_ms,203.0,ms,high_latency,upper,0.409744,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:51,20261119_104042_cb9cc7,experiment,idle,path,Host3->Host2,Host3,Host2,,jitter_ms,18.0,ms,high_latency,upper,0.706366,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:52,20261119_104042_cb9cc7,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,1.442,ms,high_latency,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:54,20261119_104042_cb9cc7,experiment,idle,path,Host4->Host1,Host4,Host1,,rtt_avg_ms,192.5,ms,high_latency,upper,0.888131,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:54,20261119_104042_cb9cc7,experiment,idle,path,Host4->Host1,Host4,Host1,,jitter_ms,15.0,ms,high_latency,upper,1.125295,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:55,20261119_104042_cb9cc7,experiment,idle,path,Host4->Host2,Host4,Host2,,rtt_avg_ms,212.5,ms,high_latency,upper,0.885637,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:55,20261119_104042_cb9cc7,experiment,idle,path,Host4->Host2,Host4,Host2,,jitter_ms,5.0,ms,high_latency,upper,1.008127,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:56,20261119_104042_cb9cc7,experiment,idle,path,Host4->Host3,Host4,Host3,,rtt_avg_ms,0.588,ms,high_latency,upper,0.341015,yes,Measurement exceeded upper threshold
+2026-11-19T10:40:56,20261119_104042_cb9cc7,experiment,idle,path,Host4->Host3,Host4,Host3,,jitter_ms,0.5,ms,high_latency,upper,0.346948,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:00,20261119_104042_cb9cc7,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,1.304,ms,high_latency,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:02,20261119_104042_cb9cc7,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,204.5,ms,high_latency,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:02,20261119_104042_cb9cc7,experiment,idle,path,Host1->Host3,Host1,Host3,,jitter_ms,13.0,ms,high_latency,upper,1.487657,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:03,20261119_104042_cb9cc7,experiment,idle,path,Host1->Host4,Host1,Host4,,rtt_avg_ms,203.5,ms,high_latency,upper,0.787581,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:03,20261119_104042_cb9cc7,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,7.0,ms,high_latency,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:05,20261119_104042_cb9cc7,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,201.5,ms,high_latency,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:06,20261119_104042_cb9cc7,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,200.5,ms,high_latency,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:06,20261119_104042_cb9cc7,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,7.0,ms,high_latency,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:08,20261119_104042_cb9cc7,experiment,idle,path,Host3->Host1,Host3,Host1,,rtt_avg_ms,206.5,ms,high_latency,upper,1.290593,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:08,20261119_104042_cb9cc7,experiment,idle,path,Host3->Host1,Host3,Host1,,jitter_ms,25.0,ms,high_latency,upper,1.704371,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:09,20261119_104042_cb9cc7,experiment,idle,path,Host3->Host2,Host3,Host2,,rtt_avg_ms,211.5,ms,high_latency,upper,0.409744,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:09,20261119_104042_cb9cc7,experiment,idle,path,Host3->Host2,Host3,Host2,,jitter_ms,7.0,ms,high_latency,upper,0.706366,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:11,20261119_104042_cb9cc7,experiment,idle,path,Host4->Host1,Host4,Host1,,rtt_avg_ms,189.5,ms,high_latency,upper,0.888131,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:11,20261119_104042_cb9cc7,experiment,idle,path,Host4->Host1,Host4,Host1,,jitter_ms,3.0,ms,high_latency,upper,1.125295,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:12,20261119_104042_cb9cc7,experiment,idle,path,Host4->Host2,Host4,Host2,,rtt_avg_ms,203.0,ms,high_latency,upper,0.885637,yes,Measurement exceeded upper threshold
+2026-11-19T10:41:12,20261119_104042_cb9cc7,experiment,idle,path,Host4->Host2,Host4,Host2,,jitter_ms,8.0,ms,high_latency,upper,1.008127,yes,Measurement exceeded upper threshold
+2026-11-19T10:46:59,20261119_104656_f8ca56,experiment,idle,path,Host1->Host4,Host1,Host4,,jitter_ms,1.082,ms,packet_loss,upper,0.870453,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:01,20261119_104656_f8ca56,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,1.4,ms,packet_loss,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:01,20261119_104656_f8ca56,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,2.66,ms,packet_loss,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:03,20261119_104656_f8ca56,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,1492.0,ms,packet_loss,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:03,20261119_104656_f8ca56,experiment,idle,path,Host2->Host4,Host2,Host4,,jitter_ms,1066.0,ms,packet_loss,upper,1.058438,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:06,20261119_104656_f8ca56,experiment,idle,path,Host3->Host4,Host3,Host4,,rtt_avg_ms,0.993,ms,packet_loss,upper,0.831969,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:06,20261119_104656_f8ca56,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,1.774,ms,packet_loss,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:08,20261119_104656_f8ca56,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:10,20261119_104656_f8ca56,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:15,20261119_104656_f8ca56,experiment,idle,path,Host1->Host2,Host1,Host2,,rtt_avg_ms,3.517,ms,packet_loss,upper,0.922236,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:15,20261119_104656_f8ca56,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,5.546,ms,packet_loss,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:19,20261119_104656_f8ca56,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,1.849,ms,packet_loss,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:21,20261119_104656_f8ca56,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,100.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:21,20261119_104656_f8ca56,experiment,idle,path,Host2->Host4,Host2,Host4,,path_reachability,0,boolean,packet_loss,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:47:23,20261119_104656_f8ca56,experiment,idle,path,Host3->Host1,Host3,Host1,,rtt_avg_ms,5.1115,ms,packet_loss,upper,1.290593,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:23,20261119_104656_f8ca56,experiment,idle,path,Host3->Host1,Host3,Host1,,jitter_ms,9.977,ms,packet_loss,upper,1.704371,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:25,20261119_104656_f8ca56,experiment,idle,path,Host3->Host4,Host3,Host4,,rtt_avg_ms,0.937,ms,packet_loss,upper,0.831969,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:25,20261119_104656_f8ca56,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,1.706,ms,packet_loss,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T10:47:27,20261119_104656_f8ca56,experiment,idle,path,Host4->Host2,Host4,Host2,,jitter_ms,1.459,ms,packet_loss,upper,1.008127,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:01,20261119_105257_b6bedf,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,100.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:01,20261119_105257_b6bedf,experiment,idle,path,Host1->Host4,Host1,Host4,,path_reachability,0,boolean,packet_loss,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T10:53:03,20261119_105257_b6bedf,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,3.9835,ms,packet_loss,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:03,20261119_105257_b6bedf,experiment,idle,path,Host2->Host3,Host2,Host3,,jitter_ms,7.733,ms,packet_loss,upper,1.531584,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:05,20261119_105257_b6bedf,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:07,20261119_105257_b6bedf,experiment,idle,path,Host3->Host1,Host3,Host1,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:09,20261119_105257_b6bedf,experiment,idle,path,Host3->Host4,Host3,Host4,,rtt_avg_ms,1.029,ms,packet_loss,upper,0.831969,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:09,20261119_105257_b6bedf,experiment,idle,path,Host3->Host4,Host3,Host4,,jitter_ms,1.742,ms,packet_loss,upper,0.927768,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:12,20261119_105257_b6bedf,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:20,20261119_105257_b6bedf,experiment,idle,path,Host1->Host3,Host1,Host3,,rtt_avg_ms,2.94,ms,packet_loss,upper,1.245113,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:20,20261119_105257_b6bedf,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:22,20261119_105257_b6bedf,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:25,20261119_105257_b6bedf,experiment,idle,path,Host2->Host3,Host2,Host3,,rtt_avg_ms,7.08,ms,packet_loss,upper,1.252038,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:25,20261119_105257_b6bedf,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:27,20261119_105257_b6bedf,experiment,idle,path,Host2->Host4,Host2,Host4,,rtt_avg_ms,3.59,ms,packet_loss,upper,0.933161,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:27,20261119_105257_b6bedf,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T10:53:33,20261119_105257_b6bedf,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,50.0,%,packet_loss,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T12:24:45,20261119_122444_0c24de,experiment,idle,path,Host1->Host2,Host1,Host2,,jitter_ms,1.192,ms,inter_switch_link_failure,upper,1.087552,yes,Measurement exceeded upper threshold
+2026-11-19T12:24:47,20261119_122444_0c24de,experiment,idle,path,Host1->Host3,Host1,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T12:24:47,20261119_122444_0c24de,experiment,idle,path,Host1->Host3,Host1,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T12:24:49,20261119_122444_0c24de,experiment,idle,path,Host1->Host4,Host1,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T12:24:49,20261119_122444_0c24de,experiment,idle,path,Host1->Host4,Host1,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T12:24:52,20261119_122444_0c24de,experiment,idle,path,Host2->Host3,Host2,Host3,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T12:24:52,20261119_122444_0c24de,experiment,idle,path,Host2->Host3,Host2,Host3,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T12:24:55,20261119_122444_0c24de,experiment,idle,path,Host2->Host4,Host2,Host4,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T12:24:55,20261119_122444_0c24de,experiment,idle,path,Host2->Host4,Host2,Host4,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T12:24:57,20261119_122444_0c24de,experiment,idle,path,Host3->Host1,Host3,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T12:24:57,20261119_122444_0c24de,experiment,idle,path,Host3->Host1,Host3,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T12:24:59,20261119_122444_0c24de,experiment,idle,path,Host3->Host2,Host3,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T12:24:59,20261119_122444_0c24de,experiment,idle,path,Host3->Host2,Host3,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T12:25:02,20261119_122444_0c24de,experiment,idle,path,Host4->Host1,Host4,Host1,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T12:25:02,20261119_122444_0c24de,experiment,idle,path,Host4->Host1,Host4,Host1,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T12:25:04,20261119_122444_0c24de,experiment,idle,path,Host4->Host2,Host4,Host2,,packet_loss_pct,100.0,%,inter_switch_link_failure,upper,0.0,yes,Measurement exceeded upper threshold
+2026-11-19T12:25:04,20261119_122444_0c24de,experiment,idle,path,Host4->Host2,Host4,Host2,,path_reachability,0,boolean,inter_switch_link_failure,direct_rule,,yes,path_reachability indicates a down or failed state
+2026-11-19T12:25:05,20261119_122444_0c24de,experiment,idle,path,Host4->Host3,Host4,Host3,,rtt_avg_ms,0.6895,ms,inter_switch_link_failure,upper,0.341015,yes,Measurement exceeded upper threshold
+2026-11-19T12:25:05,20261119_122444_0c24de,experiment,idle,path,Host4->Host3,Host4,Host3,,jitter_ms,1.241,ms,inter_switch_link_failure,upper,0.346948,yes,Measurement exceeded upper threshold
+2026-11-19T12:25:05,20261119_122444_0c24de,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T12:25:05,20261119_122444_0c24de,experiment,idle,switch_port,Switch1:Switch1-eth3,,,Switch1-eth3,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state
+2026-11-19T12:25:06,20261119_122444_0c24de,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,admin_status,0,boolean,inter_switch_link_failure,direct_rule,,yes,admin_status indicates a down or failed state
+2026-11-19T12:25:06,20261119_122444_0c24de,experiment,idle,switch_port,Switch2:Switch2-eth1,,,Switch2-eth1,oper_status,down,state,inter_switch_link_failure,direct_rule,,yes,oper_status indicates a down or failed state

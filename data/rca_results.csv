@@ -11,19 +11,46 @@ experiment_id,actual_fault,predicted_fault,bn_confidence,rule_based_root_cause,s
 20261113_131426_c316f5,normal,normal,1.0,normal,No abnormal symptoms confirmed
 20261113_144702_f4e9c2,normal,normal,1.0,normal,No abnormal symptoms confirmed
 20261113_145923_b7f349,normal,normal,1.0,normal,No abnormal symptoms confirmed
+20261121_110614_ef7174,normal,normal,1.0,high_latency,Jitter exceeds the healthy baseline threshold
+20261121_120329_23d588,normal,normal,1.0,high_latency,Jitter exceeds the healthy baseline threshold
+20261121_120909_0a948b,normal,normal,1.0,normal,No abnormal symptoms confirmed
+20261121_121952_82879e,normal,normal,1.0,normal,No abnormal symptoms confirmed
+20261121_122530_2fe72a,normal,normal,1.0,normal,No abnormal symptoms confirmed
+20261121_124104_635ce6,normal,normal,1.0,normal,No abnormal symptoms confirmed
+20261121_125609_f1e30f,normal,normal,1.0,normal,No abnormal symptoms confirmed
+20261121_130804_5b0e69,normal,normal,1.0,normal,No abnormal symptoms confirmed
+20261121_132125_4bdb28,normal,normal,1.0,normal,No abnormal symptoms confirmed
+20261121_132947_8dbf2a,normal,normal,1.0,normal,No abnormal symptoms confirmed
+20261121_134152_76548b,normal,normal,1.0,normal,No abnormal symptoms confirmed
+20261121_135108_124b61,normal,normal,1.0,normal,No abnormal symptoms confirmed
+20261119_053057_e8281c,high_latency,high_latency,1.0,high_latency,Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
 20261119_055138_ccdeef,inter_switch_link_failure,inter_switch_link_failure,1.0,inter_switch_link_failure,Inter-switch port is reported down; Network path is unreachable; Packet loss exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
+20261119_055252_2717c5,inter_switch_link_failure,inter_switch_link_failure,1.0,inter_switch_link_failure,Inter-switch port is reported down; Network path is unreachable; Packet loss exceeds the healthy baseline threshold
 20261119_055542_41445b,high_latency,high_latency,1.0,high_latency,Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
+20261119_055653_829a69,high_latency,high_latency,1.0,high_latency,Average RTT exceeds the healthy baseline threshold
 20261119_055924_68e204,packet_loss,packet_loss,1.0,packet_loss,Packet loss exceeds the healthy baseline threshold; Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
+20261119_060036_10b93b,packet_loss,packet_loss,1.0,packet_loss,Packet loss exceeds the healthy baseline threshold
+20261119_083026_0b07b3,inter_switch_link_failure,inter_switch_link_failure,1.0,inter_switch_link_failure,Inter-switch port is reported down; Network path is unreachable; Packet loss exceeds the healthy baseline threshold
+20261119_083117_2d6f4d,high_latency,high_latency,1.0,high_latency,Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
+20261119_083156_5ed199,packet_loss,packet_loss,1.0,packet_loss,Packet loss exceeds the healthy baseline threshold
 20261119_095051_d4be1b,high_latency,high_latency,1.0,high_latency,Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
 20261119_095124_4bd041,inter_switch_link_failure,inter_switch_link_failure,1.0,inter_switch_link_failure,Inter-switch port is reported down; Network path is unreachable; Packet loss exceeds the healthy baseline threshold; Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
 20261119_095212_ec12b4,packet_loss,packet_loss,1.0,packet_loss,Network path is unreachable; Packet loss exceeds the healthy baseline threshold; Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
+20261119_095658_064def,high_latency,high_latency,1.0,high_latency,Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
+20261119_095737_fc82a9,inter_switch_link_failure,inter_switch_link_failure,1.0,inter_switch_link_failure,Inter-switch port is reported down; Network path is unreachable; Packet loss exceeds the healthy baseline threshold
+20261119_095829_e116f8,packet_loss,packet_loss,1.0,packet_loss,Packet loss exceeds the healthy baseline threshold; Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
 20261119_100234_ba0998,high_latency,high_latency,1.0,high_latency,Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
+20261119_100353_1fcdc7,high_latency,high_latency,1.0,high_latency,Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
 20261119_100530_eecaa2,inter_switch_link_failure,inter_switch_link_failure,1.0,inter_switch_link_failure,Inter-switch port is reported down; Network path is unreachable; Packet loss exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
+20261119_100951_ed9a19,inter_switch_link_failure,inter_switch_link_failure,1.0,inter_switch_link_failure,Inter-switch port is reported down; Network path is unreachable; Packet loss exceeds the healthy baseline threshold
 20261119_101644_ec1295,packet_loss,packet_loss,1.0,packet_loss,Packet loss exceeds the healthy baseline threshold; Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
+20261119_102137_9931d1,packet_loss,packet_loss,1.0,packet_loss,Packet loss exceeds the healthy baseline threshold; Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
 20261119_102734_48abff,inter_switch_link_failure,inter_switch_link_failure,1.0,inter_switch_link_failure,Inter-switch port is reported down; Network path is unreachable; Packet loss exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
 20261119_102914_c80cbb,inter_switch_link_failure,inter_switch_link_failure,1.0,inter_switch_link_failure,Inter-switch port is reported down; Network path is unreachable; Packet loss exceeds the healthy baseline threshold; Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
+20261119_103032_81ba26,inter_switch_link_failure,inter_switch_link_failure,1.0,inter_switch_link_failure,Inter-switch port is reported down; Network path is unreachable; Packet loss exceeds the healthy baseline threshold
 20261119_103431_ab60a2,high_latency,high_latency,1.0,high_latency,Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
 20261119_104042_cb9cc7,high_latency,high_latency,1.0,high_latency,Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
+20261119_104533_0c010b,packet_loss,packet_loss,1.0,packet_loss,Network path is unreachable; Packet loss exceeds the healthy baseline threshold; Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
 20261119_104656_f8ca56,packet_loss,packet_loss,1.0,packet_loss,Network path is unreachable; Packet loss exceeds the healthy baseline threshold; Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
 20261119_105257_b6bedf,packet_loss,packet_loss,1.0,packet_loss,Network path is unreachable; Packet loss exceeds the healthy baseline threshold; Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold
 20261122_035611_14234d,high_latency,high_latency,1.0,high_latency,Average RTT exceeds the healthy baseline threshold; Jitter exceeds the healthy baseline threshold

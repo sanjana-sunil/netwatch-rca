@@ -8,7 +8,8 @@ THRESHOLD_FILE = Path("data/thresholds.csv")
 EXPERIMENT_FILE = Path("data/experiments.csv")
 OUTPUT_FILE = Path("data/anomalies.csv")
 
-SUPPORTED_CONDITIONS = {"idle"}
+# Conditions that have healthy thresholds in data/thresholds.csv.
+SUPPORTED_CONDITIONS = {"idle", "tcp"}
 
 STATUS_METRICS = {
     "path_reachability",
@@ -105,7 +106,7 @@ def detect_anomalies():
                 row.get("traffic_condition") or ""
             ).strip()
 
-# Process only explicitly labelled idle experiments.
+            # Process only conditions that have healthy thresholds.
             if traffic_condition not in SUPPORTED_CONDITIONS:
                 skipped["unsupported traffic condition"] += 1
                 continue

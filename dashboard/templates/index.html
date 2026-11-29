@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NetWatch-RCA · experiment results</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    (function () {
+      var q = new URLSearchParams(location.search).get("theme");
+      if (q === "light" || q === "dark" || q === "auto") localStorage.setItem("nw-theme", q);
+      var t = localStorage.getItem("nw-theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <a href="#/" class="brand-name">NetWatch-RCA</a>
+        <span class="brand-sub">Fault experiments and root-cause analysis on a four-host Mininet network</span>
+      </div>
+      <nav class="nav" aria-label="Sections">
+        <a href="#/" data-nav="overview">Overview</a>
+        <a href="#/sessions" data-nav="sessions">Sessions</a>
+        <a href="#/method" data-nav="method">How it works</a>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Colour theme">Auto</button>
+      </nav>
+    </div>
+    <div class="masthead-meta" id="as-of"></div>
+  </header>
+
+  <main id="view" class="page" aria-live="polite"></main>
+
+  <footer class="colophon">
+    Read-only view of <code>data/</code> and <code>logs/</code>. Re-run any pipeline script, then refresh this page.
+  </footer>
+
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

@@ -7,10 +7,14 @@ THRESHOLD_FILE = "data/thresholds.csv"
 EXPERIMENT_FILE = "data/experiments.csv"
 LOG_FILE = "logs/experiments_log.csv"
 
-# Initial project version: idle traffic only.
+# Traffic conditions with a healthy baseline, and therefore thresholds.
+# UDP is left out until data/udp_baseline.csv has been collected.
 BASELINE_FILES = {
     "idle": "data/baseline.csv",
+    "tcp": "data/loaded_baseline.csv",
 }
+
+SUPPORTED_CONDITIONS = set(BASELINE_FILES)
 
 OUTPUT_FILE = "data/bn_dataset.csv"
 
@@ -44,7 +48,7 @@ def load_thresholds():
 
             condition = row["traffic_condition"].strip().lower()
 
-            if condition != "idle":
+            if condition not in SUPPORTED_CONDITIONS:
                 continue
 
             key = (
@@ -389,7 +393,7 @@ def save_dataset(dataset):
 
 def main():
 
-    print("Loading idle thresholds...")
+    print(f"Loading thresholds for: {', '.join(sorted(SUPPORTED_CONDITIONS))}...")
     thresholds = load_thresholds()
 
     print("Threshold groups loaded:", len(thresholds))
@@ -400,7 +404,7 @@ def main():
     # 1. Healthy idle baseline sessions
     # =============================================
 
-    print("\nProcessing healthy idle baseline sessions...")
+    print("\nProcessing healthy baseline sessions...")
 
     for condition, filename in BASELINE_FILES.items():
 
@@ -425,10 +429,10 @@ def main():
         print(f"  {condition}: {len(sessions)} sessions")
 
     # =============================================
-    # 2. Completed idle fault experiments
+    # 2. Completed fault experiments (supported conditions)
     # =============================================
 
-    print("\nProcessing completed idle fault experiments...")
+    print("\nProcessing completed fault experiments...")
 
     fault_sessions = load_sessions(EXPERIMENT_FILE)
     valid_faults = load_valid_faults()
@@ -446,28 +450,30 @@ def main():
 
         # Get traffic condition from experiments.csv,
         # not from experiments_log.csv.
-        idle_rows = [
-            row for row in rows
-            if row["_condition"] == "idle"
-        ]
+        condition = rows[0]["_condition"]
 
-        if not idle_rows:
+        if condition not in SUPPORTED_CONDITIONS:
             skipped_fault_sessions += 1
             continue
+
+        session_rows = [
+            row for row in rows
+            if row["_condition"] == condition
+        ]
 
         dataset.append(
             make_record(
                 experiment_id,
-                "idle",
+                condition,
                 fault,
-                idle_rows,
+                session_rows,
                 thresholds,
             )
         )
 
         included_fault_sessions += 1
 
-    print("  Included idle fault sessions:", included_fault_sessions)
+    print("  Included fault sessions:", included_fault_sessions)
     print("  Skipped fault sessions:", skipped_fault_sessions)
 
     # =============================================
