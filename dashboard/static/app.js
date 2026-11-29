@@ -23,7 +23,7 @@ const FAULT_VAR = {
   bandwidth_limitation: "--f-bw",
 };
 
-const CONDITION_LABEL = { idle: "Idle", tcp: "TCP", udp: "UDP" };
+const CONDITION_LABEL = { idle: "Idle", tcp: "TCP" };
 
 /* ------------------------------------------------------------------ */
 /* DOM helpers                                                         */
@@ -834,7 +834,7 @@ async function renderOverview() {
 
   const page = h("div", { "data-view": "overview" },
     h("p", { class: "lede" },
-      "A small simulated network was broken on purpose in four different ways, under three kinds of background traffic. " +
+      "A small simulated network was broken on purpose in four different ways, with and without background traffic. " +
       "Each run was measured, compared with healthy runs, reduced to five symptoms and then diagnosed. " +
       "This page shows how well the system named the fault, and where it has not been tested yet."),
 
@@ -1247,7 +1247,7 @@ async function renderMethod() {
     ["Build a small network", "topology/network_topology.py",
       "Four hosts and two Open vSwitch switches in Mininet. Host1 and Host2 hang off Switch1, Host3 and Host4 off Switch2, and every link runs at 50 Mbit/s."],
     ["Run it, sometimes broken", "main.py · scripts/generate_traffic.py · scripts/inject_faults.py",
-      "Each session starts idle, TCP or UDP background traffic, optionally injects one of four faults on the inter-switch link, measures for about a minute, then restores the link."],
+      "Each session runs either idle or with TCP background traffic, optionally injects one of four faults on the inter-switch link, measures for about a minute, then restores the link."],
     ["Measure everything", "telemetry/collect_metrics.py",
       "Roughly every 2 seconds it pings all twelve host pairs (round-trip time, jitter, loss, reachability) and reads interface counters, switch-port status, CPU and memory. Rows are appended to baseline.csv, loaded_baseline.csv or experiments.csv."],
     ["Learn what healthy looks like", "anomaly_detection/calculate_thresholds.py → thresholds.csv",
@@ -1306,8 +1306,6 @@ async function renderMethod() {
             "run_rca.py fits the network on all sessions and then diagnoses those same sessions. Run scripts/train_bayesian_network.py to save a held-out score to data/bn_cv_predictions.csv."),
         h("li", null, h("strong", null, "The sample is small. "),
           `${m.rca_sessions} diagnosed sessions in total` + (m.cv ? `: ${m.cv.classes.map((c) => `${c.denominator} ${faultLabel(c.fault).toLowerCase()}`).join(", ")}.` : ".")),
-        h("li", null, h("strong", null, `Only ${m.diagnosed_conditions.map((c) => CONDITION_LABEL[c]).join(" and ")} traffic is diagnosed. `),
-          "UDP sessions are measured but never reach the RCA stage, because no healthy UDP baseline (data/udp_baseline.csv) has been collected to set thresholds from."),
         h("li", null, h("strong", null, "Bandwidth limitation is not modelled. "),
           "The network knows three faults plus healthy. " + (m.tcp_cross_switch_mbps !== null
             ? `On top of that, the healthy TCP flow crossing the switches only uses about ${fmtNumber(m.tcp_cross_switch_mbps)} Mbit/s, below the 5 Mbit/s cap, so this fault barely changes what is measured.`

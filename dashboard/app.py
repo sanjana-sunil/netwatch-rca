@@ -37,7 +37,7 @@ def api_meta():
 def api_overview():
     condition = request.args.get("condition", "idle")
     if condition not in store_data.CONDITIONS:
-        abort(400, "condition must be idle, tcp or udp")
+        abort(400, "condition must be idle or tcp")
     return jsonify(store_data.overview(store.get(), condition))
 
 

@@ -33,16 +33,16 @@ from scripts.prepare_bn_dataset import (  # noqa: E402
 RAW_FILES = [
     ("baseline.csv", "idle"),
     ("loaded_baseline.csv", "tcp"),
-    ("udp_baseline.csv", "udp"),
     ("experiments.csv", "idle"),
 ]
 
-CONDITIONS = ["idle", "tcp", "udp"]
+# Traffic conditions the project reports on. Runs under any other condition
+# (main.py can also generate UDP traffic) are left out of the dashboard.
+CONDITIONS = ["idle", "tcp"]
 
 CONDITION_INFO = {
     "idle": "No background traffic. Only the measurement pings run.",
     "tcp": "Three parallel iperf3 TCP flows run in the background.",
-    "udp": "Three parallel iperf3 UDP flows at 5 Mbit/s each.",
 }
 
 # Fixed display order. Colour slots follow this order (see style.css).
@@ -186,6 +186,7 @@ def load_raw():
         frames.append(df)
 
     raw = pd.concat(frames, ignore_index=True)
+    raw = raw[raw["traffic_condition"].isin(CONDITIONS)].copy()
     raw["value"] = pd.to_numeric(raw["metric_value"], errors="coerce")
     raw["fault"] = raw["fault_type"].map(clean_fault)
     raw["healthy"] = raw["mode"] != "experiment"
@@ -196,6 +197,8 @@ def load_all():
     raw = load_raw()
 
     log = read_csv(LOGS / "experiments_log.csv")
+    if log is not None and "traffic_condition" in log.columns:
+        log = log[log["traffic_condition"].str.strip().str.lower().isin(CONDITIONS)].copy()
     rca = read_csv(DATA / "rca_results.csv")
     bn = read_csv(DATA / "bn_dataset.csv")
     anomalies = read_csv(DATA / "anomalies.csv")
@@ -726,13 +729,6 @@ def data_quality_notes(data):
                 "body": "Their status in experiments_log.csv is "
                         + ", ".join(sorted(set(bad["status"]))) + ". Their data is shown but may be partial.",
             })
-
-    if not (DATA / "udp_baseline.csv").exists():
-        notes.append({
-            "level": "warn",
-            "title": "No healthy UDP baseline",
-            "body": "data/udp_baseline.csv does not exist, so UDP fault runs have nothing to be compared against.",
-        })
 
     pending = sessions[~sessions["diagnosed"]]
     if len(pending):

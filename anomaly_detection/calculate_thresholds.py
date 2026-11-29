@@ -3,8 +3,7 @@ import csv
 import statistics
 from collections import defaultdict
 
-# Healthy runs per traffic condition. UDP is not listed because no healthy
-# UDP baseline (data/udp_baseline.csv) has been collected yet.
+# Healthy runs per traffic condition (idle and TCP).
 BASELINE_FILES = {
     "idle": "data/baseline.csv",
     "tcp": "data/loaded_baseline.csv",

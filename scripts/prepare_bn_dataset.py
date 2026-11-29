@@ -8,7 +8,6 @@ EXPERIMENT_FILE = "data/experiments.csv"
 LOG_FILE = "logs/experiments_log.csv"
 
 # Traffic conditions with a healthy baseline, and therefore thresholds.
-# UDP is left out until data/udp_baseline.csv has been collected.
 BASELINE_FILES = {
     "idle": "data/baseline.csv",
     "tcp": "data/loaded_baseline.csv",

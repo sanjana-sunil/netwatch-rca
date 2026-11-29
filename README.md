@@ -51,8 +51,8 @@ Refresh the dashboard afterwards. It reloads automatically whenever a CSV change
 
 | Page | Contents |
 |---|---|
-| **Overview** | Pipeline summary (how many rows/sessions at each stage); a bar chart of diagnosis accuracy (network vs. rules) per traffic condition and a chart of sessions diagnosed vs. not analysed; a traffic filter (Idle / TCP / UDP); headline numbers (held-out accuracy, rule accuracy, faults detected, healthy readings falsely flagged, sessions diagnosed); a symptom "fingerprint" per fault; confusion matrices for the Bayesian Network and the rules side by side; how strongly each fault moves RTT, jitter, loss and reachability compared with healthy runs; what has not been analysed yet and data-quality notes. |
-| **Sessions** | Every measured run (69), filterable by fault, traffic and diagnosis outcome, sortable, searchable by experiment ID. |
+| **Overview** | Pipeline summary (how many rows/sessions at each stage); a bar chart of diagnosis accuracy (network vs. rules) per traffic condition and a chart of sessions diagnosed vs. not analysed; a traffic filter (Idle / TCP); headline numbers (held-out accuracy, rule accuracy, faults detected, healthy readings falsely flagged, sessions diagnosed); a symptom "fingerprint" per fault; confusion matrices for the Bayesian Network and the rules side by side; how strongly each fault moves RTT, jitter, loss and reachability compared with healthy runs; what has not been analysed yet and data-quality notes. |
+| **Sessions** | Every measured idle and TCP run (64), filterable by fault, traffic and diagnosis outcome, sortable, searchable by experiment ID. |
 | **Session detail** | What was injected; what each method concluded (including the held-out prediction) and the evidence; the five symptoms; a topology drawing; a heatmap of all 12 host pairs against healthy runs; a dot chart of every individual reading against its anomaly threshold (RTT / jitter / loss); a bar chart and table of the flagged readings. |
 | **How it works** | The pipeline step by step, the two diagnosis methods, the comparison of threshold methods, and the current limitations. |
 
@@ -83,7 +83,7 @@ The detection scripts were limited to idle traffic. They now also use the health
 | `anomaly_detection/threshold_detector.py` | `SUPPORTED_CONDITIONS = {"idle", "tcp"}`. |
 | `scripts/prepare_bn_dataset.py` | TCP baseline added to `BASELINE_FILES`; new `SUPPORTED_CONDITIONS`; thresholds and fault sessions are loaded for every supported condition instead of only `"idle"`. |
 
-UDP is still excluded, because no healthy UDP baseline (`data/udp_baseline.csv`) has been collected. Once it exists, add it to `BASELINE_FILES` in the first and third scripts and to `SUPPORTED_CONDITIONS` in the second.
+The project reports on idle and TCP traffic only. The dashboard ignores any runs under other traffic conditions.
 
 ### 2. Cross-validation results are saved
 `scripts/train_bayesian_network.py` already ran 5-fold cross-validation but only printed the result. It now also writes every held-out prediction to `data/bn_cv_predictions.csv` (`experiment_id, traffic_condition, fold, actual_fault, predicted_fault, confidence`). The dashboard uses this as its headline accuracy, because `run_rca.py` scores the network on the same sessions it was trained on.
@@ -104,7 +104,7 @@ UDP is still excluded, because no healthy UDP baseline (`data/udp_baseline.csv`)
 
 - **Idle results are unchanged.** Idle thresholds, symptoms and diagnoses are byte-for-byte identical to before. The original `anomalies.csv` was also missing the three newest idle sessions (22 Nov); re-running detection added them.
 - **First disagreement between the two methods.** On two healthy TCP runs (`20261121_110614_ef7174`, `20261121_120329_23d588`) jitter is slightly above its threshold. The rules stop at the first matching symptom and answer "high latency"; the Bayesian Network weighs all five symptoms and correctly answers "healthy".
-- **Not diagnosed:** 12 sessions. These are 5 UDP fault runs (no UDP baseline), 6 bandwidth-limitation runs (not one of the faults the network models), and 1 interrupted idle run (`prepare_bn_dataset.py` only uses completed runs).
+- **Not diagnosed:** 7 of the 64 sessions. These are 6 bandwidth-limitation runs (not one of the faults the network models), and 1 interrupted idle run (`prepare_bn_dataset.py` only uses completed runs).
 
 ## Known limitations
 - Every confidence, in-sample and held-out, is 1.00. With about 11 sessions per fault the symptom patterns never overlap, so the model has not yet been tested on ambiguous runs.
