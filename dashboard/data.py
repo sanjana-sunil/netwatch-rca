@@ -364,10 +364,34 @@ def build_sessions(data):
     sessions["not_diagnosed_reason"] = sessions.apply(
         lambda row: not_diagnosed_reason(row, threshold_conditions), axis=1
     )
+    sessions["not_diagnosed_kind"] = sessions.apply(
+        lambda row: not_diagnosed_kind(row, threshold_conditions), axis=1
+    )
 
     sessions["fault_rank"] = sessions["fault"].map(fault_sort_key)
     sessions = sessions.sort_values("started", ascending=False)
     return sessions
+
+
+NOT_DIAGNOSED_KINDS = [
+    ("no_baseline", "No healthy baseline"),
+    ("not_modelled", "Fault not modelled"),
+    ("incomplete", "Run incomplete"),
+    ("other", "Other"),
+]
+
+
+def not_diagnosed_kind(row, threshold_conditions):
+    """Short category for why a session has no diagnosis (mirrors not_diagnosed_reason)."""
+    if row["diagnosed"]:
+        return None
+    if row["condition"] not in threshold_conditions:
+        return "no_baseline"
+    if row["fault"] == "bandwidth_limitation":
+        return "not_modelled"
+    if isinstance(row["status"], str) and row["status"] != "completed":
+        return "incomplete"
+    return "other"
 
 
 def not_diagnosed_reason(row, threshold_conditions):
@@ -504,6 +528,7 @@ def overview(data, condition):
         "confusion": confusion(diagnosed),
         "impact": impact(data, condition),
         "coverage": coverage_grid(sessions),
+        "by_condition": results_by_condition(sessions),
         "notes": data_quality_notes(data),
     }
 
@@ -626,6 +651,29 @@ def impact(data, condition):
                 "no_reply_sessions": no_reply,
             })
         out["metrics"].append({"metric": metric, "label": label, "unit": unit, "scale": scale, "values": values})
+    return out
+
+
+def results_by_condition(sessions):
+    """Accuracy of each method and the reasons sessions were skipped, per traffic condition."""
+    out = []
+    for condition in CONDITIONS:
+        cond = sessions[sessions["condition"] == condition]
+        diagnosed = cond[cond["diagnosed"]]
+        held_out = cond[cond["cv_predicted"].notna()]
+        skipped = cond[~cond["diagnosed"]]["not_diagnosed_kind"].value_counts().to_dict()
+        out.append({
+            "condition": condition,
+            "collected": int(len(cond)),
+            "diagnosed": int(len(diagnosed)),
+            "skipped": [
+                {"kind": kind, "label": label, "count": int(skipped.get(kind, 0))}
+                for kind, label in NOT_DIAGNOSED_KINDS
+            ],
+            "cv_accuracy": rate(held_out["cv_correct"].sum(), len(held_out)) if len(held_out) else None,
+            "bn_accuracy": rate(diagnosed["bn_correct"].sum(), len(diagnosed)) if len(diagnosed) else None,
+            "rule_accuracy": rate(diagnosed["rule_correct"].sum(), len(diagnosed)) if len(diagnosed) else None,
+        })
     return out
 
 
@@ -764,6 +812,22 @@ def session_detail(data, experiment_id):
             })
         heat.append({"path": path, "cross_switch": is_cross_switch(path), "cells": cells})
 
+    # Every individual reading per host pair, in time order, for the strip chart.
+    readings = {}
+    path_rows = rows[rows["entity_type"] == "path"].sort_values("timestamp")
+    for metric in ("rtt_avg_ms", "jitter_ms", "packet_loss_pct"):
+        metric_rows = path_rows[path_rows["metric_name"] == metric]
+        readings[metric] = [
+            {
+                "path": path,
+                "cross_switch": is_cross_switch(path),
+                "values": [py(v) for v in metric_rows.loc[metric_rows["entity_name"] == path, "value"]],
+                "healthy": ref.get((condition, path, metric)),
+                "threshold": thresholds.get((path, metric)),
+            }
+            for path in paths
+        ]
+
     ports = []
     status_rows = rows[rows["entity_name"].isin(INTER_SWITCH_PORTS) & (rows["metric_name"] == "oper_status")]
     for port in INTER_SWITCH_PORTS:
@@ -792,6 +856,7 @@ def session_detail(data, experiment_id):
         "symptoms": [{"key": k, "label": l, "help": h} for k, l, h in SYMPTOMS],
         "metrics": [{"metric": m, "label": l, "unit": u} for m, l, u in PATH_METRICS],
         "heat": heat,
+        "readings": readings,
         "has_thresholds": bool(thresholds),
         "has_healthy_reference": any(k[0] == condition for k in ref),
         "ports": ports,

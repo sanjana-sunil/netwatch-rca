@@ -25,6 +25,8 @@
   --bad: #a8321d;
   --warn: #8a5a00;
   --bar: #5d574d;
+  --m-net: #008a72;
+  --m-rules: #b36a1e;
 
   /* sequential: distance from healthy (rust) */
   --h0: #f4efe6; --h1: #f1dccd; --h2: #e8bfa7; --h3: #db9a7c;
@@ -59,6 +61,8 @@
     --bad: #ef8062;
     --warn: #d9a441;
     --bar: #b3aa9a;
+    --m-net: #2a9c89;
+    --m-rules: #d0843a;
     --h0: #26231f; --h1: #3b2a22; --h2: #5a3424; --h3: #803f28;
     --h4: #a8502f; --h5: #cf6a44; --h6: #f0946c;
     --g0: #26231f; --g1: #34302a; --g2: #48433b; --g3: #625c52;
@@ -85,6 +89,8 @@
   --bad: #ef8062;
   --warn: #d9a441;
   --bar: #b3aa9a;
+  --m-net: #2a9c89;
+  --m-rules: #d0843a;
   --h0: #26231f; --h1: #3b2a22; --h2: #5a3424; --h3: #803f28;
   --h4: #a8502f; --h5: #cf6a44; --h6: #f0946c;
   --g0: #26231f; --g1: #34302a; --g2: #48433b; --g3: #625c52;
@@ -387,3 +393,11 @@ summary:hover { color: var(--ink); }
 }
 
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.chart-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--ink-2); margin: 0 0 8px; }
+.chart-legend .key { display: inline-flex; align-items: center; gap: 7px; }
+.chart-legend .key i { display: inline-block; width: 12px; height: 10px; border-radius: 2px; }
+.chart-legend .key i.dot { width: 9px; height: 9px; border-radius: 50%; }
+.chart-legend .key i.tick { width: 2px; height: 12px; border-radius: 0; background: var(--ink-2); }
+.chart-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+.seg.small button { font-size: 13px; padding: 3px 10px; }

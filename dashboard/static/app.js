@@ -338,14 +338,16 @@ function hBars(rows, opts) {
   const W = 460, labelW = 150, rightPad = 56, rowH = 28, thick = 14, top = 6, bottom = 24;
   const H = top + rows.length * rowH + bottom;
   const x0 = labelW, x1 = W - rightPad;
-  const max = opts.max || niceMax(Math.max(...rows.map((r) => r.value || 0)));
+  const top_ = Math.max(...rows.map((r) => r.value || 0));
+  const max = opts.max || (opts.integer ? Math.max(4, Math.ceil(top_ / 4) * 4) : niceMax(top_));
+  const fmt = (v) => (opts.integer ? String(Math.round(v)) : fmtNumber(v));
   const xs = (v) => x0 + (v / max) * (x1 - x0);
   const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": opts.label });
 
   [0, 0.25, 0.5, 0.75, 1].forEach((f) => {
     const x = xs(f * max);
     svg.appendChild(s("line", { class: "grid", x1: x, x2: x, y1: top, y2: H - bottom }));
-    svg.appendChild(s("text", { x, y: H - bottom + 15, "text-anchor": "middle", class: "num" }, `${fmtNumber(f * max)}${opts.unit || ""}`));
+    svg.appendChild(s("text", { x, y: H - bottom + 15, "text-anchor": "middle", class: "num" }, `${fmt(f * max)}${opts.unit || ""}`));
   });
   svg.appendChild(s("line", { class: "axis", x1: x0, x2: x0, y1: top, y2: H - bottom }));
 
@@ -364,10 +366,186 @@ function hBars(rows, opts) {
       const d = `M${x0},${y} H${x - rad} A${rad},${rad} 0 0 1 ${x},${y + rad} V${y + thick - rad} A${rad},${rad} 0 0 1 ${x - rad},${y + thick} H${x0} Z`;
       svg.appendChild(s("path", { d, style: "fill:var(--bar)" }));
     }
-    svg.appendChild(s("text", { x: x + 6, y: yMid + 4, class: "t-ink num" }, `${fmtNumber(r.value)}${opts.unit || ""}`));
+    svg.appendChild(s("text", { x: x + 6, y: yMid + 4, class: "t-ink num" }, `${fmt(r.value)}${opts.unit || ""}`));
     const hit = s("rect", { class: "hit", x: 0, y: yMid - rowH / 2, width: W, height: rowH });
-    withTip(hit, [`${fmtNumber(r.value)}${opts.unit || ""}`, r.label, r.detail]);
+    withTip(hit, [`${fmt(r.value)}${opts.unit || ""}`, r.label, r.detail]);
     svg.appendChild(hit);
+  });
+  return svg;
+}
+
+/* Bar shape: square at the baseline (x0), 4px rounded data end. */
+function barPath(x0, x, y, thick, roundEnd) {
+  const w = x - x0;
+  if (w <= 0.5) return null;
+  const r = roundEnd === false ? 0 : Math.min(4, w, thick / 2);
+  return `M${x0},${y} H${x - r} A${r},${r} 0 0 1 ${x},${y + r} V${y + thick - r} A${r},${r} 0 0 1 ${x - r},${y + thick} H${x0} Z`;
+}
+
+function legendKeys(keys) {
+  return h("div", { class: "chart-legend" }, keys.map((k) =>
+    h("span", { class: "key" }, h("i", { class: k.shape || null, style: k.color ? `background:${k.color}` : null }), k.label)));
+}
+
+/* Accuracy of the network (held out) and the rules, per traffic condition. */
+function accuracyChart(rows) {
+  const W = 560, labelW = 64, rightPad = 128, groupH = 54, thick = 13, gap = 3, top = 6, bottom = 24;
+  const H = top + rows.length * groupH + bottom;
+  const x0 = labelW, x1 = W - rightPad;
+  const xs = (v) => x0 + (v / 100) * (x1 - x0);
+  const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": "Diagnosis accuracy by method and traffic condition" });
+
+  [0, 25, 50, 75, 100].forEach((t) => {
+    svg.appendChild(s("line", { class: "grid", x1: xs(t), x2: xs(t), y1: top, y2: H - bottom }));
+    svg.appendChild(s("text", { x: xs(t), y: H - bottom + 15, "text-anchor": "middle", class: "num" }, `${t}%`));
+  });
+
+  rows.forEach((r, i) => {
+    const gy = top + i * groupH + groupH / 2;
+    svg.appendChild(s("text", { x: x0 - 10, y: gy + 4, "text-anchor": "end", class: "t-strong" }, CONDITION_LABEL[r.condition] || r.condition));
+    const net = r.cv_accuracy || r.bn_accuracy;
+    if (!net && !r.rule_accuracy) {
+      const noBase = r.skipped.find((k) => k.kind === "no_baseline" && k.count);
+      svg.appendChild(s("text", { x: x0 + 8, y: gy + 4, "font-style": "italic" },
+        noBase ? `not diagnosed: no healthy ${CONDITION_LABEL[r.condition]} baseline` : "not diagnosed"));
+      return;
+    }
+    const series = [
+      { v: net, color: "var(--m-net)", name: r.cv_accuracy ? "Bayesian Network, held-out sessions" : "Bayesian Network, training data" },
+      { v: r.rule_accuracy, color: "var(--m-rules)", name: "Rule-based diagnosis" },
+    ];
+    series.forEach((ser, j) => {
+      const y = gy - thick - gap / 2 + j * (thick + gap);
+      if (!ser.v) return;
+      const x = xs(ser.v.pct);
+      const d = barPath(x0, x, y, thick);
+      if (d) svg.appendChild(s("path", { d, style: `fill:${ser.color}` }));
+      svg.appendChild(s("text", { x: x + 6, y: y + thick - 2, class: "t-ink num" },
+        `${pct(ser.v)}  (${ser.v.numerator}/${ser.v.denominator})`));
+      const hit = s("rect", { class: "hit", x: 0, y, width: W, height: thick + gap });
+      withTip(hit, [pct(ser.v), `${ser.name}, ${CONDITION_LABEL[r.condition]} traffic`,
+        `${ser.v.numerator} of ${ser.v.denominator} sessions named the injected fault`]);
+      svg.appendChild(hit);
+    });
+  });
+  return h("div", null,
+    legendKeys([
+      { color: "var(--m-net)", label: "Bayesian Network (on held-out sessions)" },
+      { color: "var(--m-rules)", label: "Rule-based diagnosis" },
+    ]),
+    svg);
+}
+
+/* Sessions collected per traffic condition, split into diagnosed / not analysed. */
+function coverageChart(rows) {
+  const W = 560, labelW = 64, rightPad = 16, rowH = 54, thick = 20, top = 6;
+  const H = top + rows.length * rowH;
+  const x0 = labelW, x1 = W - rightPad;
+  const max = Math.max(1, ...rows.map((r) => r.collected));
+  const xs = (n) => x0 + (n / max) * (x1 - x0);
+  const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": "Sessions diagnosed and not analysed, per traffic condition" });
+
+  rows.forEach((r, i) => {
+    const y = top + i * rowH + 4;
+    const yMid = y + thick / 2;
+    svg.appendChild(s("text", { x: x0 - 10, y: yMid + 4, "text-anchor": "end", class: "t-strong" }, CONDITION_LABEL[r.condition] || r.condition));
+    const skipped = r.collected - r.diagnosed;
+    const xd = xs(r.diagnosed);
+    if (r.diagnosed) {
+      const d = barPath(x0, xd, y, thick, skipped === 0);
+      if (d) svg.appendChild(s("path", { d, style: "fill:var(--bar)" }));
+      if (xd - x0 > 92) svg.appendChild(s("text", { x: x0 + 8, y: yMid + 4, style: "fill:var(--surface);font-weight:600" }, `${r.diagnosed} diagnosed`));
+    }
+    if (skipped) {
+      const start = r.diagnosed ? xd + 2 : x0;
+      const d = barPath(start, xs(r.collected), y, thick);
+      if (d) svg.appendChild(s("path", { d, style: "fill:var(--g2)" }));
+    }
+    const reasons = r.skipped.filter((k) => k.count).map((k) => `${k.count} ${k.label.toLowerCase()}`);
+    const caption = skipped
+      ? `${r.diagnosed} of ${r.collected} diagnosed · not analysed: ${reasons.join(", ")}`
+      : `all ${r.collected} sessions diagnosed`;
+    svg.appendChild(s("text", { x: x0, y: y + thick + 15, class: "small" }, caption));
+    const hit = s("rect", { class: "hit", x: 0, y: y - 4, width: W, height: rowH });
+    withTip(hit, [`${r.diagnosed} of ${r.collected} diagnosed`, `${CONDITION_LABEL[r.condition]} traffic`, skipped ? `Not analysed: ${reasons.join(", ")}` : null].filter(Boolean));
+    svg.appendChild(hit);
+  });
+  return h("div", null,
+    legendKeys([{ color: "var(--bar)", label: "Diagnosed" }, { color: "var(--g2)", label: "Not analysed" }]),
+    svg);
+}
+
+/* Every reading in one session: one row per host pair, one dot per reading,
+   with a tick at that pair's anomaly threshold. */
+function readingsStrip(rows, metric, fault) {
+  const isLog = metric.metric !== "packet_loss_pct";
+  const W = 640, labelW = 124, rightPad = 120, rowH = 24, groupH = 26, top = 6, bottom = 26;
+  const x0 = labelW, x1 = W - rightPad;
+
+  const nums = [];
+  rows.forEach((r) => {
+    r.values.forEach((v) => { if (v !== null) nums.push(v); });
+    if (r.threshold !== null && r.threshold !== undefined) nums.push(r.threshold);
+    if (r.healthy !== null && r.healthy !== undefined) nums.push(r.healthy);
+  });
+  let xs, ticks;
+  if (isLog) {
+    const pos = nums.filter((v) => v > 0);
+    const lo = Math.pow(10, Math.floor(Math.log10(pos.length ? Math.min(...pos) : 0.1)));
+    let hi = Math.pow(10, Math.ceil(Math.log10(pos.length ? Math.max(...pos) : 1)));
+    if (hi <= lo) hi = lo * 10;
+    ticks = [];
+    for (let t = lo; t <= hi * 1.0001; t *= 10) ticks.push(t);
+    xs = (v) => x0 + ((Math.log10(Math.max(v, lo)) - Math.log10(lo)) / (Math.log10(hi) - Math.log10(lo))) * (x1 - x0);
+  } else {
+    ticks = [0, 25, 50, 75, 100];
+    xs = (v) => x0 + (v / 100) * (x1 - x0);
+  }
+
+  const groups = [[true, "Crosses Switch1–Switch2"], [false, "Stays on one switch"]]
+    .map(([cross, title]) => ({ title, rows: rows.filter((r) => r.cross_switch === cross) }))
+    .filter((g) => g.rows.length);
+  const H = top + groups.reduce((a, g) => a + groupH + g.rows.length * rowH, 0) + bottom;
+  const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": `${metric.label} readings for every host pair` });
+
+  ticks.forEach((t) => {
+    svg.appendChild(s("line", { class: "grid", x1: xs(t), x2: xs(t), y1: top, y2: H - bottom }));
+    svg.appendChild(s("text", { x: xs(t), y: H - bottom + 15, "text-anchor": "middle", class: "num" }, isLog ? fmtNumber(t) : `${t}%`));
+  });
+
+  let y = top;
+  groups.forEach((g) => {
+    svg.appendChild(s("text", { x: 0, y: y + 17, class: "small" }, g.title));
+    y += groupH;
+    g.rows.forEach((r) => {
+      const yMid = y + rowH / 2;
+      svg.appendChild(s("text", { x: 0, y: yMid + 4, class: "t-ink", style: "font-family:var(--mono);font-size:11.5px" }, r.path.replace("->", " → ")));
+      const hasT = r.threshold !== null && r.threshold !== undefined;
+      if (hasT) {
+        svg.appendChild(s("line", { x1: xs(r.threshold), x2: xs(r.threshold), y1: yMid - 8, y2: yMid + 8, style: "stroke:var(--ink-2);stroke-width:2" }));
+      }
+      const valid = r.values.filter((v) => v !== null);
+      const missing = r.values.length - valid.length;
+      valid.forEach((v, k) => {
+        const off = (k - (valid.length - 1) / 2) * 2.5;
+        svg.appendChild(s("circle", { class: "dot", cx: xs(v), cy: yMid + off, r: 4.5, style: `fill:${faultColor(fault)}` }));
+      });
+      if (missing) {
+        svg.appendChild(s("text", { x: x1 + 10, y: yMid + 4, "font-style": "italic" },
+          valid.length ? `+${missing} no reply` : `no reply (${missing}/${r.values.length})`));
+      }
+      const above = hasT ? valid.filter((v) => v > r.threshold).length : null;
+      const hit = s("rect", { class: "hit", x: 0, y, width: W, height: rowH });
+      withTip(hit, [
+        r.path.replace("->", " → "),
+        valid.length ? `Readings: ${valid.map((v) => fmtValue(v, metric.unit)).join(", ")}` : "No reading returned",
+        missing && valid.length ? `${missing} reading(s) got no reply` : null,
+        hasT ? `Threshold ${fmtValue(r.threshold, metric.unit)}: ${above} of ${valid.length} above` : "No threshold for this traffic",
+        r.healthy !== null && r.healthy !== undefined ? `Healthy runs: ${fmtValue(r.healthy, metric.unit)}` : null,
+      ].filter(Boolean));
+      svg.appendChild(hit);
+      y += rowH;
+    });
   });
   return svg;
 }
@@ -665,6 +843,13 @@ async function renderOverview() {
       pipelineStrip(data.pipeline)),
 
     h("section", { class: "section" },
+      sectionHead("Results across traffic conditions",
+        "How often each method named the injected fault, and how many of the collected sessions could be diagnosed at all."),
+      h("div", { class: "two-col" },
+        h("div", { class: "card" }, h("h3", null, "Diagnosis accuracy"), accuracyChart(data.by_condition)),
+        h("div", { class: "card" }, h("h3", null, "Sessions diagnosed"), coverageChart(data.by_condition)))),
+
+    h("section", { class: "section" },
       h("div", { class: "filters" },
         h("span", { class: "filter-label" }, "Traffic during the run"),
         conditionFilter(renderOverview),
@@ -873,6 +1058,32 @@ function heatTable(detail) {
       : h("p", { class: "small muted" }, "No healthy baseline exists for this traffic condition, so latency cells are left uncoloured."));
 }
 
+function readingsSection(detail) {
+  const metrics = [
+    { metric: "rtt_avg_ms", label: "Round-trip time", unit: "ms" },
+    { metric: "jitter_ms", label: "Jitter", unit: "ms" },
+    { metric: "packet_loss_pct", label: "Packet loss", unit: "%" },
+  ];
+  let current = metrics[0];
+  const holder = h("div", { style: "max-width:760px" });
+  const seg = h("div", { class: "seg small", role: "group", "aria-label": "Measurement" });
+  const draw = () => {
+    seg.querySelectorAll("button").forEach((b, i) => b.setAttribute("aria-pressed", String(metrics[i] === current)));
+    holder.replaceChildren(readingsStrip(detail.readings[current.metric], current, detail.session.fault));
+  };
+  metrics.forEach((m) => seg.appendChild(h("button", { type: "button", onclick: () => { current = m; draw(); } }, m.label)));
+  draw();
+  return h("div", null,
+    h("div", { class: "chart-head" },
+      legendKeys([
+        { color: faultColor(detail.session.fault), shape: "dot", label: "one reading" },
+        { shape: "tick", label: detail.has_thresholds ? "anomaly threshold" : "no threshold for this traffic" },
+      ]),
+      seg),
+    h("div", { class: "panel-sub" }, "Round-trip time and jitter on a log scale; loss from 0 to 100 %."),
+    holder);
+}
+
 function anomalySection(detail) {
   const s0 = detail.session;
   if (!detail.anomaly_groups.length) {
@@ -901,7 +1112,13 @@ function anomalySection(detail) {
         h("td", { class: "num" }, a.metric_value === "" || a.metric_value === null ? "—" : `${a.metric_value} ${a.unit || ""}`),
         h("td", { class: "num" }, a.threshold === "" || a.threshold === null ? "—" : a.threshold),
         h("td", { class: "small muted" }, a.anomaly_reason)))))));
-  return h("div", null, groups, raw);
+  const bars = hBars(detail.anomaly_groups.map((g) => ({
+    label: g.metric, value: g.count,
+    detail: `${plural(g.count, "flagged reading")} on ${g.entities.length} ${g.entities.length === 1 ? "entity" : "entities"}`,
+  })), { label: "Flagged readings by measurement", integer: true });
+  return h("div", null,
+    h("div", { style: "max-width:620px;margin-bottom:14px" }, bars),
+    groups, raw);
 }
 
 async function renderSession(id) {
@@ -976,6 +1193,11 @@ async function renderSession(id) {
       sectionHead("Where it showed up",
         "Every fault targets the link between the two switches, so only host pairs that cross it should change. Each cell is that pair’s median over the session, coloured by how far it sits from healthy runs."),
       h("div", { class: "topo-wrap" }, topology(ss.fault, detail.ports), heatTable(detail))),
+
+    h("section", { class: "section" },
+      sectionHead("Every reading in this session",
+        "One row per host pair and one dot per measurement round. The tick marks that pair’s anomaly threshold: dots to the right of it were flagged."),
+      readingsSection(detail)),
 
     h("section", { class: "section" },
       sectionHead("Flagged readings", "Readings that broke a healthy limit or reported a down state (from anomalies.csv)."),

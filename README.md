@@ -51,9 +51,9 @@ Refresh the dashboard afterwards. It reloads automatically whenever a CSV change
 
 | Page | Contents |
 |---|---|
-| **Overview** | Pipeline summary (how many rows/sessions at each stage); a traffic filter (Idle / TCP / UDP); headline numbers (held-out accuracy, rule accuracy, faults detected, healthy readings falsely flagged, sessions diagnosed); a symptom "fingerprint" per fault; confusion matrices for the Bayesian Network and the rules side by side; how strongly each fault moves RTT, jitter, loss and reachability compared with healthy runs; what has not been analysed yet and data-quality notes. |
+| **Overview** | Pipeline summary (how many rows/sessions at each stage); a bar chart of diagnosis accuracy (network vs. rules) per traffic condition and a chart of sessions diagnosed vs. not analysed; a traffic filter (Idle / TCP / UDP); headline numbers (held-out accuracy, rule accuracy, faults detected, healthy readings falsely flagged, sessions diagnosed); a symptom "fingerprint" per fault; confusion matrices for the Bayesian Network and the rules side by side; how strongly each fault moves RTT, jitter, loss and reachability compared with healthy runs; what has not been analysed yet and data-quality notes. |
 | **Sessions** | Every measured run (69), filterable by fault, traffic and diagnosis outcome, sortable, searchable by experiment ID. |
-| **Session detail** | What was injected; what each method concluded (including the held-out prediction) and the evidence; the five symptoms; a topology drawing; a heatmap of all 12 host pairs against healthy runs; the flagged readings. |
+| **Session detail** | What was injected; what each method concluded (including the held-out prediction) and the evidence; the five symptoms; a topology drawing; a heatmap of all 12 host pairs against healthy runs; a dot chart of every individual reading against its anomaly threshold (RTT / jitter / loss); a bar chart and table of the flagged readings. |
 | **How it works** | The pipeline step by step, the two diagnosis methods, the comparison of threshold methods, and the current limitations. |
 
 Design choices worth knowing:
